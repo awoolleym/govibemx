@@ -1484,10 +1484,61 @@ def portafolio_body(lang):
                 "No stock photos, no bought images: real clients, with the "
                 "published price of each service.")
         cierre = "See something you like? We'll do it for you."
+    # Dos secciones de texto después de la rejilla.
+    #
+    # No son relleno de SEO, aunque también arreglen eso: la página tenía
+    # 60 KB, 128 fotos y UN solo encabezado que decía "Portafolio", y era
+    # la más pesada y la menos estructurada del sitio.  Google la había
+    # descubierto y no la rastreaba, mientras sí indexaba /precios (24 KB,
+    # 9 encabezados).  Una página que es casi pura imagen le da pocas
+    # razones para gastar rastreo.
+    #
+    # Y contestan la pregunta que de verdad tiene quien va bajando fotos:
+    # "¿eso se puede en mí?".  Hasta ahora la página no la contestaba.
+    n_cab = sum(1 for x in PORTAFOLIO if x[1] == "cabello")
+    n_una = sum(1 for x in PORTAFOLIO if x[1] == "unas")
+    n_pes = sum(1 for x in PORTAFOLIO if x[1] == "pestanas")
+    if lang == "es":
+        extra = [
+          ("Qué estás viendo", [
+            f"{n_cab} trabajos de cabello, {n_una} de uñas y {n_pes} de pestañas, separados con los "
+            "filtros de arriba. Cada foto lleva la técnica con la que se hizo y el precio desde el "
+            "que arranca ese servicio.",
+            "Un aviso honesto sobre el color: el resultado depende de con qué cabello llegas. Un "
+            "balayage sobre cabello virgen y uno sobre cabello con tinte viejo no terminan en el "
+            "mismo tono, aunque se haga exactamente el mismo trabajo. Por eso los precios de color "
+            "dicen «desde», y por eso conviene lo de abajo."]),
+          ("Cómo pedir algo que viste aquí", [
+            "Mándanos la foto por WhatsApp antes de agendar. Te decimos tres cosas: si se puede en tu "
+            "cabello o tus uñas tal como están hoy, cuánto costaría en tu caso, y cuánto tarda.",
+            "Si la respuesta honesta es que primero necesitas otra cosa, te lo decimos. Sale más "
+            "barato enterarse antes que a medio servicio."]),
+        ]
+    else:
+        extra = [
+          ("What you are looking at", [
+            f"{n_cab} hair jobs, {n_una} nail sets and {n_pes} lash sets, split by the filters above. "
+            "Every photo carries the technique it was done with and the price that service starts at.",
+            "An honest note about colour: the result depends on the hair you walk in with. A balayage "
+            "on virgin hair and one on hair with old dye do not land on the same tone, even with "
+            "exactly the same work. That is why colour prices say \u201cfrom\u201d, and why the next "
+            "part is worth reading."]),
+          ("How to ask for something you saw here", [
+            "Send us the photo on WhatsApp before you book. We will tell you three things: whether it "
+            "works on your hair or nails as they are today, what it would cost in your case, and how "
+            "long it takes.",
+            "If the honest answer is that you need something else first, we say so. Finding out "
+            "beforehand is cheaper than finding out halfway through."]),
+        ]
+    bloques = "".join(
+        f'<h2>{e(titulo)}</h2>' + "".join(f'<p>{e(x)}</p>' for x in parrafos)
+        for titulo, parrafos in extra)
+
     return (f'<section class="pf-cab"><div class="wrap">'
             f'<p class="eyebrow">{e(eyebrow)}</p><h1>{e(h1)}</h1>'
             f'<p class="lede">{e(lede)}</p></div></section>'
             f'<section class="pf-sec"><div class="wrap">{portafolio_html(lang)}</div></section>'
+            f'<section><div class="wrap" style="max-width:74ch">{bloques}</div></section>'
             f'<section class="alt"><div class="wrap" style="text-align:center">'
             f'<p class="pf-cierre">{e(cierre)}</p>'
             f'<div class="btn-row" style="justify-content:center">'
