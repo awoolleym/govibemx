@@ -18,41 +18,41 @@ Everything people ask us in the chair, written down. First things first: which o
 
 ### The five techniques
 
-#### Classic 1x1 — $900
+#### Classic 1x1 — $870
 
 One extension on each of your natural lashes. It is a full set, so how dense it looks depends on how much natural lash you have. This is the entry technique and the most natural. If you have never worn extensions, start here.
 
-Application: 1 hora 30 minutos · Fill: $550
+Application: 1 hora 30 minutos · Fill: $525
 
-#### Flat — $950
+#### Flat — $930
 
 Uses a flat-based fiber that wraps your natural lash instead of resting on a single point. It weighs less and bonds better, so it works well if your lashes are fine or brittle.
 
-Application: 1 hora 30 minutos · Fill: $600
+Application: 1 hora 30 minutos · Fill: $580
 
-#### YY — $1,200
+#### YY — $1,160
 
 Y-shaped interlaced fibers: each extension covers twice the area without twice the weight. It creates a denser look without loading the natural lash. A good middle ground between classic and volume.
 
-Application: 1 hora 30 minutos · Fill: $550
+Application: 1 hora 30 minutos · Fill: $640
 
-#### Hybrid — $1,300
+#### Hybrid — $1,280
 
 Combines 1x1 and volume: one classic extension and one volume fan, alternating. Looks fuller even without much natural lash. It is the middle ground, and the set we are asked for most.
 
-Application: 2 horas · Fill: $650
+Application: 2 horas · Fill: $640
 
-#### Russian volume — $1,400
+#### Russian volume — $1,395
 
 Three extensions in a fan on each of your natural lashes. We do not recommend it if you have not worn hybrid or classic first — the natural lash needs to be prepared for the weight.
 
-Application: 2 horas · Fill: $650
+Application: 2 horas · Fill: $755
 
 ## Why fills are necessary
 
 Your lashes follow a growth cycle: you shed roughly four or five a day, and each one takes its extension with it. That is why a fill is not an extra, it is part of the service. Extensions do not damage or pull out your natural lashes — what you see falling is the normal cycle.
 
-The fill is priced at the lash artist's assessment, based on your aftercare, your growth and how much lash you still have: you need at least 50% retention. Past 21 days it is no longer a fill — most extensions will have shed — so it is charged as removal ($150) plus a new set.
+The fill is priced at the lash artist's assessment, based on your aftercare, your growth and how much lash you still have: you need at least 50% retention. Past 21 days it is no longer a fill — most extensions will have shed — so it is charged as removal ($175) plus a new set.
 
 ## Caring for your extensions
 
@@ -66,7 +66,7 @@ The fill is priced at the lash artist's assessment, based on your aftercare, you
 
 How long your extensions last depends directly on how you care for them. Well cared for and filled on schedule, they last as long as you want them to.
 
-## Lash lift — $530
+## Lash lift — $525
 
 A lash lift raises your natural lash from the root for a natural effect. No synthetic hair is used: the process uses pigment and keratin, so it does not damage the lash. It includes black tint and lasts six to eight weeks, depending on the person and their aftercare. Application takes an hour and you can repeat it as often as you like.
 
@@ -78,9 +78,9 @@ A lash lift raises your natural lash from the root for a natural effect. No synt
 
 ## Brows: design and lamination
 
-Brow design ($450) combines mapping, waxing and pressing, shaped to your face. Brow lamination ($500) follows the same process, but the hair is pressed upward, which is what creates the fuller, brushed-up look. If you only want it shaped and tidied, a brow wax ($220) does that and nothing else.
+Brow design ($525) combines mapping, waxing and pressing, shaped to your face. Brow lamination ($580) follows the same process, but the hair is pressed upward, which is what creates the fuller, brushed-up look. If you only want it shaped and tidied, a brow wax ($260) does that and nothing else.
 
-We also offer facial and underarm waxing, and makeup application ($1,200) for events. The full list is below.
+We also offer facial and underarm waxing, and makeup application ($1,105) for events. The full list is below.
 
 ## Sitemap
 

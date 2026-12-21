@@ -12,121 +12,119 @@ Nuestro trabajo
 
 Todo lo que ves aquí salió de esta silla, en Guadalajara 70-B. Sin filtros de stock ni fotos compradas: son clientas reales, con el precio publicado de cada servicio.
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Balayage desde $2,800
+Balayage desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Rubios y babylights desde $2,800
+Rubios y babylights desde $2,670
 
-Color y alisado desde $950
+Color y alisado desde $930
 
-Color y alisado desde $950
+Color y alisado desde $930
 
-Color y alisado desde $950
+Color y alisado desde $930
 
-Color y alisado desde $950
+Color y alisado desde $930
 
-Color y alisado desde $950
+Color y alisado desde $930
 
-Color y alisado desde $950
+Color y alisado desde $930
 
-Color y alisado desde $950
-
-Color fantasía cotización en el salón
+Color y alisado desde $930
 
 Color fantasía cotización en el salón
 
@@ -140,133 +138,135 @@ Color fantasía cotización en el salón
 
 Color fantasía cotización en el salón
 
-Uñas con diseño desde $250
+Color fantasía cotización en el salón
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas con diseño desde $250
+Uñas con diseño desde $290
 
-Uñas de un tono desde $250
+Uñas con diseño desde $290
 
-Uñas de un tono desde $250
+Uñas de un tono desde $290
 
-Uñas de un tono desde $250
+Uñas de un tono desde $290
 
-Uñas de un tono desde $250
+Uñas de un tono desde $290
 
-Uñas de un tono desde $250
+Uñas de un tono desde $290
 
-Uñas de un tono desde $250
+Uñas de un tono desde $290
 
-Uñas de un tono desde $250
+Uñas de un tono desde $290
 
-Uñas de un tono desde $250
+Uñas de un tono desde $290
 
-Uñas de un tono desde $250
+Uñas de un tono desde $290
 
-Uñas de un tono desde $250
+Uñas de un tono desde $290
 
-Uñas de un tono desde $250
+Uñas de un tono desde $290
 
-Volumen ruso $1,400
+Uñas de un tono desde $290
 
-Volumen ruso $1,400
+Volumen ruso $1,395
 
-Extensiones híbridas $1,300
+Volumen ruso $1,395
 
-Extensiones híbridas $1,300
+Extensiones híbridas $1,280
 
-Extensiones 1x1 $900
+Extensiones híbridas $1,280
 
-Extensiones híbridas $1,300
+Extensiones 1x1 $870
 
-Extensiones 1x1 $900
+Extensiones híbridas $1,280
 
-Volumen ruso $1,400
+Extensiones 1x1 $870
 
-Volumen ruso $1,400
+Volumen ruso $1,395
 
-Extensiones híbridas $1,300
+Volumen ruso $1,395
 
-Extensiones 1x1 $900
+Extensiones híbridas $1,280
 
-Extensiones 1x1 $900
+Extensiones 1x1 $870
 
-Extensiones híbridas $1,300
+Extensiones 1x1 $870
 
-Volumen ruso $1,400
+Extensiones híbridas $1,280
 
-Extensiones 1x1 $900
+Volumen ruso $1,395
 
-Extensiones 1x1 $900
+Extensiones 1x1 $870
 
-Extensiones 1x1 $900
+Extensiones 1x1 $870
 
-Extensiones 1x1 $900
+Extensiones 1x1 $870
 
-Extensiones híbridas $1,300
+Extensiones 1x1 $870
 
-Extensiones híbridas $1,300
+Extensiones híbridas $1,280
 
-Extensiones híbridas $1,300
+Extensiones híbridas $1,280
 
-Volumen ruso $1,400
+Extensiones híbridas $1,280
 
-Extensiones híbridas $1,300
+Volumen ruso $1,395
 
-Extensiones híbridas $1,300
+Extensiones híbridas $1,280
 
-Extensiones 1x1 $900
+Extensiones híbridas $1,280
 
-Extensiones híbridas $1,300
+Extensiones 1x1 $870
 
-Extensiones híbridas $1,300
+Extensiones híbridas $1,280
 
-Volumen ruso $1,400
+Extensiones híbridas $1,280
+
+Volumen ruso $1,395
 
 Todavía no hay fotos en esta categoría.
 

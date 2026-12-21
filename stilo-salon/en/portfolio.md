@@ -12,121 +12,119 @@ Our work
 
 Everything here came out of this chair, at Guadalajara 70-B. No stock photos, no bought images: real clients, with the published price of each service.
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Balayage from $2,800
+Balayage from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Blondes & babylights from $2,800
+Blondes & babylights from $2,670
 
-Color & smoothing from $950
+Color & smoothing from $930
 
-Color & smoothing from $950
+Color & smoothing from $930
 
-Color & smoothing from $950
+Color & smoothing from $930
 
-Color & smoothing from $950
+Color & smoothing from $930
 
-Color & smoothing from $950
+Color & smoothing from $930
 
-Color & smoothing from $950
+Color & smoothing from $930
 
-Color & smoothing from $950
-
-Fantasy color quoted in the salon
+Color & smoothing from $930
 
 Fantasy color quoted in the salon
 
@@ -140,133 +138,135 @@ Fantasy color quoted in the salon
 
 Fantasy color quoted in the salon
 
-Nail art from $250
+Fantasy color quoted in the salon
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Nail art from $250
+Nail art from $290
 
-Single-shade nails from $250
+Nail art from $290
 
-Single-shade nails from $250
+Single-shade nails from $290
 
-Single-shade nails from $250
+Single-shade nails from $290
 
-Single-shade nails from $250
+Single-shade nails from $290
 
-Single-shade nails from $250
+Single-shade nails from $290
 
-Single-shade nails from $250
+Single-shade nails from $290
 
-Single-shade nails from $250
+Single-shade nails from $290
 
-Single-shade nails from $250
+Single-shade nails from $290
 
-Single-shade nails from $250
+Single-shade nails from $290
 
-Single-shade nails from $250
+Single-shade nails from $290
 
-Single-shade nails from $250
+Single-shade nails from $290
 
-Russian volume set $1,400
+Single-shade nails from $290
 
-Russian volume set $1,400
+Russian volume set $1,395
 
-Hybrid set $1,300
+Russian volume set $1,395
 
-Hybrid set $1,300
+Hybrid set $1,280
 
-Classic 1x1 set $900
+Hybrid set $1,280
 
-Hybrid set $1,300
+Classic 1x1 set $870
 
-Classic 1x1 set $900
+Hybrid set $1,280
 
-Russian volume set $1,400
+Classic 1x1 set $870
 
-Russian volume set $1,400
+Russian volume set $1,395
 
-Hybrid set $1,300
+Russian volume set $1,395
 
-Classic 1x1 set $900
+Hybrid set $1,280
 
-Classic 1x1 set $900
+Classic 1x1 set $870
 
-Hybrid set $1,300
+Classic 1x1 set $870
 
-Russian volume set $1,400
+Hybrid set $1,280
 
-Classic 1x1 set $900
+Russian volume set $1,395
 
-Classic 1x1 set $900
+Classic 1x1 set $870
 
-Classic 1x1 set $900
+Classic 1x1 set $870
 
-Classic 1x1 set $900
+Classic 1x1 set $870
 
-Hybrid set $1,300
+Classic 1x1 set $870
 
-Hybrid set $1,300
+Hybrid set $1,280
 
-Hybrid set $1,300
+Hybrid set $1,280
 
-Russian volume set $1,400
+Hybrid set $1,280
 
-Hybrid set $1,300
+Russian volume set $1,395
 
-Hybrid set $1,300
+Hybrid set $1,280
 
-Classic 1x1 set $900
+Hybrid set $1,280
 
-Hybrid set $1,300
+Classic 1x1 set $870
 
-Hybrid set $1,300
+Hybrid set $1,280
 
-Russian volume set $1,400
+Hybrid set $1,280
+
+Russian volume set $1,395
 
 No photos in this category yet.
 

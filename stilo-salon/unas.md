@@ -1,6 +1,6 @@
 ---
 title: "Uñas, Manicure y Pedicure en Roma Norte, CDMX | Stilo Salón"
-description: "Manicure spa desde $220, gel desde $180, acrílico desde $480, esculturales desde $580. Paquete mani + pedi con gel $750. Roma Norte, CDMX."
+description: "Manicure spa desde $260, gel desde $210, acrílico desde $465, esculturales desde $580. Paquete mani + pedi con gel $870. Roma Norte, CDMX."
 url: https://stilo-salon.com/unas
 date: 2026-12-21
 last_updated: 2026-12-21
@@ -32,43 +32,43 @@ Precios en pesos mexicanos (MXN).
 
 | Servicio | Precio | Duración |
 | --- | --- | --- |
-| Manicure Express · sin gel | $180 | — |
-| Manicure Spa · sales, exfoliación, masaje y esmalte | $220 | — |
-| Manicure Express con Gel · drill, limado y gel hasta 2 tonos lisos | $250 | — |
-| Manicure Spa + Gel · spa completo con gel hasta 2 tonos | $350 | — |
-| Pedicure Ruso | $330 | — |
-| Pedicure Spa · tina con sales, limado de talón, masaje y esmalte | $360 | — |
-| Pedicure Spa + Gel · spa completo con gel hasta 2 tonos | $450 | — |
-| Paquete Mani Spa + Pedi Spa con Gel · ambos servicios con gel hasta 2 tonos lisos | $750 | — |
+| Manicure Express · sin gel | $210 | — |
+| Manicure Spa · sales, exfoliación, masaje y esmalte | $260 | — |
+| Manicure Express con Gel · drill, limado y gel hasta 2 tonos lisos | $290 | — |
+| Manicure Spa + Gel · spa completo con gel hasta 2 tonos | $410 | — |
+| Pedicure Ruso | $385 | — |
+| Pedicure Spa · tina con sales, limado de talón, masaje y esmalte | $420 | — |
+| Pedicure Spa + Gel · spa completo con gel hasta 2 tonos | $525 | — |
+| Paquete Mani Spa + Pedi Spa con Gel · ambos servicios con gel hasta 2 tonos lisos | $870 | — |
 
 ### Gel, Esmalte y Vitaminas
 
 | Servicio | Precio | Duración |
 | --- | --- | --- |
-| Gel Manos · hasta 2 tonos lisos · tono adicional $20 | $180 | — |
-| Gel Pies · hasta 2 tonos lisos · tono adicional $20 | $220 | — |
-| Esmalte · hasta 2 tonos lisos · tono adicional $10 | $150 | — |
-| Retiro de Gel | $50 | — |
-| Calcio · fortalece la uña natural | $150 | — |
-| Calcio + Gel · hasta 2 tonos lisos | $280 | — |
-| Rubber · cubre imperfecciones y da volumen a uñas débiles | $150 | — |
-| Vitamina · protege y fortalece la uña natural | $180 | — |
+| Gel Manos · hasta 2 tonos lisos · tono adicional $25 | $210 | — |
+| Gel Pies · hasta 2 tonos lisos · tono adicional $25 | $260 | — |
+| Esmalte · hasta 2 tonos lisos · tono adicional $15 | $175 | — |
+| Retiro de Gel | $120 | — |
+| Calcio · fortalece la uña natural | $175 | — |
+| Calcio + Gel · hasta 2 tonos lisos | $325 | — |
+| Rubber · cubre imperfecciones y da volumen a uñas débiles | $175 | — |
+| Vitamina · protege y fortalece la uña natural | $175 | — |
 
 ### Acrílico y Esculturales
 
 | Servicio | Precio | Duración |
 | --- | --- | --- |
-| Acrílico sobre uña natural | desde $480 | — |
-| Retoque de Acrílico | desde $350 | — |
+| Acrílico sobre uña natural | desde $465 | — |
+| Retoque de Acrílico | desde $410 | — |
 | Uña Escultural con Gel · hasta el #2, hasta 2 tonos lisos | desde $580 | — |
-| Retoque Escultural con Gel · hasta el #2, hasta 2 tonos lisos | desde $400 | — |
-| Uña Tip con Gel · hasta el #2, hasta 2 tonos lisos | desde $530 | — |
-| Retoque de Uña Tip con Gel · hasta el #3, hasta 2 tonos lisos | desde $350 | — |
-| Soft Gel · hasta 2 tonos lisos | $600 | — |
-| Acripie | desde $450 | — |
-| Retiro de Acrílico | $100 | — |
-| Retiro de Soft Gel + Aplicación Nueva · con nueva aplicación | $100 | — |
-| Retiro de Soft Gel · sin nueva aplicación | $150 | — |
+| Retoque Escultural con Gel · hasta el #2, hasta 2 tonos lisos | desde $465 | — |
+| Uña Tip con Gel · hasta el #2, hasta 2 tonos lisos | desde $525 | — |
+| Retoque de Uña Tip con Gel · hasta el #3, hasta 2 tonos lisos | desde $410 | — |
+| Soft Gel · hasta 2 tonos lisos | $700 | — |
+| Acripie | desde $445 | — |
+| Retiro de Acrílico | $120 | — |
+| Retiro de Soft Gel + Aplicación Nueva · con nueva aplicación | $120 | — |
+| Retiro de Soft Gel · sin nueva aplicación | $175 | — |
 
 ## Sitemap
 

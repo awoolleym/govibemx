@@ -1,6 +1,6 @@
 ---
 title: "Corte, Color y Balayage en Roma Norte, CDMX | Stilo Salón"
-description: "Corte dama desde $390, tinte desde $950, balayage desde $2,800, nanoplastia desde $2,900. Precios y duraciones publicados. Guadalajara 70-B, Roma Norte, CDMX."
+description: "Corte dama desde $385, tinte desde $930, balayage desde $2,670, nanoplastia desde $2,900. Precios y duraciones publicados. Guadalajara 70-B, Roma Norte, CDMX."
 url: https://stilo-salon.com/cabello
 date: 2026-12-21
 last_updated: 2026-12-21
@@ -18,11 +18,11 @@ Las estaciones de corte y color.
 
 ## Trabajos hechos aquí
 
-Balayage · 3 horas · desde $2,800
+Balayage · 3 horas · desde $2,670
 
-Balayage en cabello largo · desde $2,800
+Balayage en cabello largo · desde $2,670
 
-Raíz oscura a puntas claras · desde $2,800
+Raíz oscura a puntas claras · desde $2,670
 
 Ver todo el portafolio →
 
@@ -32,21 +32,21 @@ Precios en pesos mexicanos (MXN).
 
 | Servicio | Precio | Duración |
 | --- | --- | --- |
-| Corte Dama · con moldeado | $390 | 30 min |
+| Corte Dama · con moldeado | $385 | 30 min |
 | Corte Dama · con lavado y peinado | $490 | 30 min |
-| Corte Caballero | $290 | 30 min |
-| Corte Niño / Niña | $230 | 30 min |
-| Tinte · a partir del hombro | desde $950 | 1 h 15 |
-| Retoque de Raíz | $1,050 | 1 h 15 |
-| Matiz · a partir del hombro | desde $1,050 | 1 h 15 |
-| Baño de Color · a partir del hombro | desde $1,050 | 1 h 15 |
-| Balayage · a partir del hombro | desde $2,800 | 3 h |
-| Babylights · a partir del hombro | desde $2,800 | 3 h |
-| Base · a partir del hombro | desde $1,500 | 2 h |
-| Split Ender · elimina puntas abiertas | $700 | 1 h |
+| Corte Caballero | $270 | 30 min |
+| Corte Niño / Niña | $225 | 30 min |
+| Tinte · a partir del hombro | desde $930 | 1 h 15 |
+| Retoque de Raíz | $1,045 | 1 h 15 |
+| Matiz · a partir del hombro | desde $1,045 | 1 h 15 |
+| Baño de Color · a partir del hombro | desde $1,045 | 1 h 15 |
+| Balayage · a partir del hombro | desde $2,670 | 3 h |
+| Babylights · a partir del hombro | desde $2,670 | 3 h |
+| Base · a partir del hombro | desde $1,395 | 2 h |
+| Split Ender · elimina puntas abiertas | desde $700 | 1 h |
 | Alto Peinado | desde $700 | 30 min |
-| Alaciado o Moldeado con Secadora · a partir del hombro | desde $350 | 1 h |
-| Alaciado Express · a partir del hombro | desde $350 | 1 h |
+| Alaciado o Moldeado con Secadora · a partir del hombro | desde $325 | 1 h |
+| Alaciado Express · a partir del hombro | desde $325 | 1 h |
 
 ### Tratamientos y Alisados
 
@@ -54,9 +54,9 @@ Precios en pesos mexicanos (MXN).
 | --- | --- | --- |
 | Nanoplastia · alisado sin formol | desde $2,900 | 2 h |
 | Brazilian Blowout · el tratamiento de keratina · a partir del hombro | desde $2,900 | 2 h |
-| Botox Capilar · a partir del hombro | desde $2,200 | 1 h |
-| Tratamiento Profundo Hidratante · a partir del hombro | $800 | 1 h |
-| Ampolleta Hidratante Alfa Parf | $220 | — |
+| Botox Capilar · a partir del hombro | desde $2,090 | 1 h |
+| Tratamiento Profundo Hidratante · a partir del hombro | desde $605 | 1 h |
+| Ampolleta Hidratante Alfa Parf | $260 | — |
 
 ## Sitemap
 

@@ -14,11 +14,11 @@ Qué técnica te conviene, por qué el retoque a tiempo protege tu uña natural,
 
 ## Acrílico, gel, escultural y soft gel: qué te conviene
 
-La diferencia no es de precio, es de para qué. El gel (desde $180) va sobre tu uña natural y le da color y resistencia: dura de dos a tres semanas y es lo más noble con la uña. El acrílico ($480) construye estructura encima: aguanta más y permite largo, pero pide retoque puntual. La uña escultural con gel (desde $580) construye largo con gel en lugar de acrílico — queda más ligera y flexible, y suele sentirse más natural. Y el soft gel ($600) llega al mismo largo por otro camino, que explicamos abajo.
+La diferencia no es de precio, es de para qué. El gel (desde $210) va sobre tu uña natural y le da color y resistencia: dura de dos a tres semanas y es lo más noble con la uña. El acrílico ($465) construye estructura encima: aguanta más y permite largo, pero pide retoque puntual. La uña escultural con gel (desde $580) construye largo con gel en lugar de acrílico — queda más ligera y flexible, y suele sentirse más natural. Y el soft gel ($700) llega al mismo largo por otro camino, que explicamos abajo.
 
 ## Soft gel: qué es y cuándo conviene
 
-El soft gel ($600) no se esculpe ni se construye con acrílico: es una punta de gel ya formada que se adhiere sobre tu uña y se cura con lámpara. Eso cambia tres cosas que se notan.
+El soft gel ($700) no se esculpe ni se construye con acrílico: es una punta de gel ya formada que se adhiere sobre tu uña y se cura con lámpara. Eso cambia tres cosas que se notan.
 
 - Pesa menos. De las opciones que dan largo es la más ligera, y la que menos se siente puesta.
 - No huele. El acrílico lleva monómero y su olor se queda en el aire un rato; el soft gel no lo usa.
@@ -30,7 +30,7 @@ Lo que cede a cambio: la forma viene hecha. Si buscas una curva o un largo muy p
 
 El retoque va cada tres o cuatro semanas. No es por vender más: conforme la uña crece, el material se despega de la raíz y queda una cámara de aire donde entra humedad. Ahí es donde se daña la uña natural — no en el acrílico en sí. Esperar dos meses no ahorra dinero, cuesta uña. El retoque siempre sale más barato que el juego completo.
 
-El retiro ($100) lo hacemos siempre con técnica y producto. Arrancarte el acrílico en casa se lleva capas de tu uña natural, y recuperarlas toma meses.
+El retiro ($120) lo hacemos siempre con técnica y producto. Arrancarte el acrílico en casa se lleva capas de tu uña natural, y recuperarlas toma meses.
 
 ## Por qué el retoque cuesta casi lo mismo que uno nuevo
 
@@ -44,7 +44,7 @@ Lo que sí te ahorras es el material de la extensión y el esculpido del largo, 
 
 ## Si traes la uña débil: empieza por aquí
 
-Después de mucho tiempo con acrílico es normal que la uña quede delgada. Para eso están las vitaminas (desde $150), que no son color sino tratamiento: el calcio fortalece, el rubber cubre imperfecciones y da cuerpo a uñas delgadas, y la vitamina protege mientras la uña se recupera. Se pueden combinar con gel ($280 calcio + gel) para que no dejes de traerlas arregladas mientras sanan.
+Después de mucho tiempo con acrílico es normal que la uña quede delgada. Para eso están las vitaminas (desde $175), que no son color sino tratamiento: el calcio fortalece, el rubber cubre imperfecciones y da cuerpo a uñas delgadas, y la vitamina protege mientras la uña se recupera. Se pueden combinar con gel ($325 calcio + gel) para que no dejes de traerlas arregladas mientras sanan.
 
 Y una recomendación honesta: si tu uña natural está sana, un gel bien puesto se ve igual de bien que el acrílico y la cuida más. Te lo vamos a decir aunque el acrílico cueste más.
 

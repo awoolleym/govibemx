@@ -1,6 +1,6 @@
 ---
 title: "Stilo Salón | Salón de Belleza en Roma Norte, CDMX"
-description: "Salón de belleza en Roma Norte, CDMX. Corte desde $390, balayage desde $2,800, pestañas desde $900. Precios publicados, sin sorpresas. Reserva en línea."
+description: "Salón de belleza en Roma Norte, CDMX. Corte desde $385, balayage desde $2,670, pestañas desde $870. Precios publicados, sin sorpresas. Reserva en línea."
 url: https://stilo-salon.com/
 date: 2026-12-21
 last_updated: 2026-12-21
@@ -20,25 +20,25 @@ Nuestros servicios
 
 Corte, tinte, balayage, babylights, matiz y peinado.
 
-desde $390
+desde $385
 
 ### Tratamientos
 
 Nanoplastia, Brazilian Blowout, botox capilar e hidratación profunda.
 
-desde $800
+desde $605
 
 ### Uñas
 
 Manicure y pedicure spa, gel, acrílico, esculturales y vitaminas.
 
-desde $150
+desde $175
 
 ### Pestañas y Cejas
 
 Extensiones 1x1 a volumen ruso, lifting, laminado y diseño de ceja.
 
-desde $450
+desde $525
 
 Trabajamos con producto profesional
 
@@ -46,7 +46,7 @@ Antes de agendar
 
 ## ¿No sabes qué servicio necesitas?
 
-Pide una cita de valoración: mándanos una foto de tu cabello, tus uñas o tus pestañas por WhatsApp y te decimos qué te conviene, cuánto cuesta y cuánto tarda — antes de que reserves nada. Si la respuesta honesta es un tratamiento de $800 y no un alisado de $2,900, te lo vamos a decir.
+Pide una cita de valoración: mándanos una foto de tu cabello, tus uñas o tus pestañas por WhatsApp y te decimos qué te conviene, cuánto cuesta y cuánto tarda — antes de que reserves nada. Si la respuesta honesta es un tratamiento de $605 y no un alisado de $2,900, te lo vamos a decir.
 
 Por qué Stilo
 
@@ -72,12 +72,12 @@ Precios en pesos mexicanos (MXN).
 
 | Servicio | Precio | Duración |
 | --- | --- | --- |
-| Corte Dama · con moldeado | $390 | 30 min |
-| Corte Caballero | $290 | 30 min |
-| Balayage · a partir del hombro | desde $2,800 | 3 h |
+| Corte Dama · con moldeado | $385 | 30 min |
+| Corte Caballero | $270 | 30 min |
+| Balayage · a partir del hombro | desde $2,670 | 3 h |
 | Nanoplastia · alisado sin formol | desde $2,900 | 2 h |
-| Extensiones 1x1 · técnica clásica, una extensión por pestaña | $900 | 1 h 30 |
-| Manicure Spa + Gel · spa completo con gel hasta 2 tonos | $350 | — |
+| Extensiones 1x1 · técnica clásica, una extensión por pestaña | $870 | 1 h 30 |
+| Manicure Spa + Gel · spa completo con gel hasta 2 tonos | $410 | — |
 
 Preguntas frecuentes
 

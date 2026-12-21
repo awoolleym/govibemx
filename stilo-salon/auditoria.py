@@ -195,7 +195,7 @@ for req in ("HairSalon", "FAQPage"):
 # con el número que le convenga.
 NO_SON_SERVICIOS = {
     "2,000",   # mínimo para 3 meses sin intereses
-    "20", "10",  # costo de un tono adicional sobre gel o esmalte
+    "25", "15",  # costo de un tono adicional sobre gel o esmalte
 }
 bq = pathlib.Path(__file__).resolve().parent / "build.py"
 if bq.exists():
