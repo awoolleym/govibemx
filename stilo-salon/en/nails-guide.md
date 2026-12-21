@@ -14,11 +14,11 @@ Which technique suits you, why fills on schedule protect your natural nail, and 
 
 ## Acrylic, gel, sculpted and soft gel: what suits you
 
-The difference is not price, it is purpose. Gel (from $210) goes over your natural nail for color and resistance: it lasts two to three weeks and is the gentlest option. Acrylic ($465) builds structure on top: it holds up longer and allows length, but needs fills on schedule. Sculpted gel nails (from $580) build length with gel instead of acrylic — lighter and more flexible, and they usually feel more natural. And soft gel ($700) reaches the same length a different way, explained below.
+The difference is not price, it is purpose. Gel (from $220) goes over your natural nail for color and resistance: it lasts two to three weeks and is the gentlest option. Acrylic ($480) builds structure on top: it holds up longer and allows length, but needs fills on schedule. Sculpted gel nails (from $580) build length with gel instead of acrylic — lighter and more flexible, and they usually feel more natural. And soft gel ($600) reaches the same length a different way, explained below.
 
 ## Soft gel: what it is and when it suits you
 
-Soft gel ($700) is neither sculpted nor built with acrylic: it is a pre-shaped gel tip bonded onto your nail and cured under the lamp. That changes three things you can feel.
+Soft gel ($600) is neither sculpted nor built with acrylic: it is a pre-shaped gel tip bonded onto your nail and cured under the lamp. That changes three things you can feel.
 
 - It weighs less. Of the options that add length it is the lightest, and the least noticeable to wear.
 - No smell. Acrylic uses monomer and its smell lingers in the air; soft gel does not use it.
@@ -30,7 +30,7 @@ What it gives up: the shape comes ready-made. If you want a particular curve or 
 
 Fills go every three to four weeks. This is not about selling more: as the nail grows, the product lifts at the base and leaves an air pocket where moisture gets in. That is where the natural nail gets damaged — not from the acrylic itself. Waiting two months does not save money, it costs nail. A fill is cheaper than a full set, though not half the price — we explain why below.
 
-Removal ($120) is always done with proper technique and product. Prying acrylic off at home takes layers of your natural nail with it, and those take months to grow back.
+Removal ($150) is always done with proper technique and product. Prying acrylic off at home takes layers of your natural nail with it, and those take months to grow back.
 
 ## Why a fill costs almost the same as a new set
 
@@ -44,7 +44,7 @@ When is it better to start fresh instead of filling? Once you have several fills
 
 ## If your nails are weak: start here
 
-After a long run of acrylic it is normal for the nail to end up thin. That is what nail vitamins (from $175) are for — treatment, not color: calcium strengthens, rubber base covers imperfections and adds body to thin nails, and nail vitamin protects while the nail recovers. They combine with gel ($325 calcium + gel) so you do not have to go bare while they heal.
+After a long run of acrylic it is normal for the nail to end up thin. That is what nail vitamins ($180 each) are for — treatment, not color: calcium strengthens, rubber base covers imperfections and adds body to thin nails, and nail vitamin protects while the nail recovers. They combine with gel ($330 calcium + gel) so you do not have to go bare while they heal.
 
 And an honest recommendation: if your natural nail is healthy, a well-applied gel looks just as good as acrylic and treats it better. We will tell you so, even though acrylic costs more.
 

@@ -1,6 +1,6 @@
 ---
 title: "Stilo Salón | Beauty Salon in Roma Norte, Mexico City"
-description: "Beauty salon in Roma Norte, Mexico City. Cuts from $385, balayage from $2,670, lashes from $870 MXN. Published prices, no surprises. Book online."
+description: "Beauty salon in Roma Norte, Mexico City. Cuts from $390, balayage from $2,800, lashes from $900 MXN. Published prices, no surprises. Book online."
 url: https://stilo-salon.com/en/
 date: 2026-12-21
 last_updated: 2026-12-21
@@ -20,25 +20,25 @@ Our services
 
 Cuts, color, balayage, babylights, toner and styling.
 
-from $385
+from $390
 
 ### Treatments
 
 Nanoplasty, Brazilian Blowout, hair botox and deep hydration.
 
-from $605
+from $650
 
 ### Nails
 
 Spa manicure and pedicure, gel, acrylic, sculpted nails and vitamins.
 
-from $175
+from $180
 
 ### Lashes & Brows
 
 Extensions from 1x1 to Russian volume, lifts, lamination and brow design.
 
-from $525
+from $530
 
 We work with professional product
 
@@ -46,7 +46,7 @@ Before you book
 
 ## Not sure which service you need?
 
-Ask for a valuation: send us a photo of your hair, nails or lashes on WhatsApp and we will tell you what suits you, what it costs and how long it takes — before you book anything. If the honest answer is a $605 treatment rather than a $2,900 smoothing service, we will say so.
+Ask for a valuation: send us a photo of your hair, nails or lashes on WhatsApp and we will tell you what suits you, what it costs and how long it takes — before you book anything. If the honest answer is a $650 treatment rather than a $2,900 smoothing service, we will say so.
 
 Why Stilo
 
@@ -72,11 +72,11 @@ Prices in Mexican pesos (MXN).
 
 | Service | Price | Duration |
 | --- | --- | --- |
-| Women's Haircut · with blow-dry shaping | $385 | 30 min |
-| Men's Haircut | $270 | 30 min |
-| Balayage · shoulder length and up | from $2,670 | 3 h |
+| Women's Haircut · with blow-dry shaping | $390 | 30 min |
+| Men's Haircut | $290 | 30 min |
+| Balayage · shoulder length and up | from $2,800 | 3 h |
 | Nanoplasty · formaldehyde-free smoothing | from $2,900 | 2 h |
-| Classic 1x1 Set · classic technique, one extension per lash | $870 | 1 h 30 |
+| Classic 1x1 Set · classic technique, one extension per lash | $900 | 1 h 30 |
 | Spa Manicure + Gel · full spa with gel up to 2 shades | $410 | — |
 
 Frequently asked

@@ -74,7 +74,7 @@ cabecera `Link` con llms.txt y las dos fichas.
 ## Examples — Ejemplos
 
 - «¿Cuánto cuesta un balayage?» → en llms.txt, sección Corte, Color y
-  Peinado. Responder «desde $2,670, y sube según el largo», nunca «$2,670».
+  Peinado. Responder «desde $2,800, y sube según el largo», nunca «$2,800».
 - «¿Abren el domingo?» → no. Lunes a viernes 9:00–20:00, sábado 9:00–19:00.
 - «Quiero cita el sábado» → no la confirmes tú. Manda a
   https://stilo-salon.com/#contacto, que redacta el mensaje y lo abre en

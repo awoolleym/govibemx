@@ -14,13 +14,13 @@ Lo que más nos preguntan en la silla, escrito: qué técnica de color es cuál,
 
 ## Balayage, babylights y matiz: cuál es cuál
 
-Son las tres cosas que más nos preguntan, y se confunden seguido. El balayage se pinta a mano alzada, barriendo el color de medios a puntas: deja una transición suave y crece sin línea marcada, por eso aguanta meses sin retoque. Los babylights son mechones muy finos tomados desde la raíz, que imitan el aclarado natural del sol en el cabello de un niño — se ven más parejos y menos contrastados que el balayage. Ambos toman tres horas y arrancan en $2,670.
+Son las tres cosas que más nos preguntan, y se confunden seguido. El balayage se pinta a mano alzada, barriendo el color de medios a puntas: deja una transición suave y crece sin línea marcada, por eso aguanta meses sin retoque. Los babylights son mechones muy finos tomados desde la raíz, que imitan el aclarado natural del sol en el cabello de un niño — se ven más parejos y menos contrastados que el balayage. Ambos toman tres horas y arrancan en $2,800.
 
-El matiz no aclara: neutraliza. Es lo que quita el amarillo o el naranja que aparece semanas después de un aclarado, y por eso suele ir después de un balayage, no en lugar de él. El baño de color deposita tono y brillo sin levantar la base. Los dos arrancan en $1,045 y toman hora y cuarto.
+El matiz no aclara: neutraliza. Es lo que quita el amarillo o el naranja que aparece semanas después de un aclarado, y por eso suele ir después de un balayage, no en lugar de él. El baño de color deposita tono y brillo sin levantar la base. Los dos arrancan en $1,050 y toman hora y cuarto.
 
 ## Cada cuándo retocar la raíz
 
-El cabello crece alrededor de un centímetro al mes. Con un tinte global o una base, la raíz se nota a las cuatro o seis semanas y ahí va el retoque de raíz ($1,045). Con balayage o babylights el crecimiento es suave por diseño: puedes estirarlo a tres o cuatro meses, y muchas clientas solo entran a matiz en medio. Esa es la ventaja real de las técnicas a mano alzada, y la razón por la que a la larga salen más baratas.
+El cabello crece alrededor de un centímetro al mes. Con un tinte global o una base, la raíz se nota a las cuatro o seis semanas y ahí va el retoque de raíz ($1,050). Con balayage o babylights el crecimiento es suave por diseño: puedes estirarlo a tres o cuatro meses, y muchas clientas solo entran a matiz en medio. Esa es la ventaja real de las técnicas a mano alzada, y la razón por la que a la larga salen más baratas.
 
 ## Los tres alisados, comparados
 
@@ -30,9 +30,9 @@ No son lo mismo y elegir mal es caro. Esta es la diferencia:
 | --- | --- | --- | --- | --- |
 | Nanoplastia | $2,900 | 2 h | Alisa de verdad, sin formol. Reestructura la fibra. | Quieres el cabello liso y con brillo varios meses. |
 | Brazilian Blowout | $2,900 | 2 h | Es el tratamiento de keratina. Sella la cutícula y baja el frizz, conservando movimiento. | Quieres controlar el frizz pero no perder tu onda natural. |
-| Botox capilar | $2,090 | 1 h | No alisa: rellena y repara. | Tu cabello está poroso o maltratado por decoloración. |
+| Botox capilar | $2,200 | 1 h | No alisa: rellena y repara. | Tu cabello está poroso o maltratado por decoloración. |
 
-Si no sabes cuál te toca, mándanos una foto por WhatsApp. A veces la respuesta honesta es un tratamiento profundo hidratante de $605 y no un alisado de $2,900 — y preferimos decírtelo antes que cobrarte de más.
+Si no sabes cuál te toca, mándanos una foto por WhatsApp. A veces la respuesta honesta es un tratamiento profundo hidratante de $650 y no un alisado de $2,900 — y preferimos decírtelo antes que cobrarte de más.
 
 ## Split Ender: cortar solo la punta abierta
 

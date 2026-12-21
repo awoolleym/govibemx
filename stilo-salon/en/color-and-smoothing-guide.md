@@ -14,13 +14,13 @@ What people ask us most in the chair, written down: which color technique is whi
 
 ## Balayage, babylights and toner: which is which
 
-These are the three we get asked about most, and they get confused constantly. Balayage is painted freehand, sweeping color from mid-length to ends: it leaves a soft transition and grows out without a hard line, which is why it holds for months between appointments. Babylights are very fine sections taken from the root, imitating the way sun naturally lightens a child's hair — more even and less contrasted than balayage. Both take three hours and start at $2,670.
+These are the three we get asked about most, and they get confused constantly. Balayage is painted freehand, sweeping color from mid-length to ends: it leaves a soft transition and grows out without a hard line, which is why it holds for months between appointments. Babylights are very fine sections taken from the root, imitating the way sun naturally lightens a child's hair — more even and less contrasted than balayage. Both take three hours and start at $2,800.
 
-Toner does not lighten — it neutralizes. It is what removes the yellow or orange that appears weeks after lightening, which is why it usually follows a balayage rather than replacing it. A color gloss deposits tone and shine without lifting the base. Both start at $1,045 and take an hour and fifteen.
+Toner does not lighten — it neutralizes. It is what removes the yellow or orange that appears weeks after lightening, which is why it usually follows a balayage rather than replacing it. A color gloss deposits tone and shine without lifting the base. Both start at $1,050 and take an hour and fifteen.
 
 ## How often to touch up your roots
 
-Hair grows about a centimeter a month. With full color or a base, the root shows at four to six weeks, and that is when a root touch-up ($1,045) goes in. With balayage or babylights the grow-out is soft by design: you can stretch it to three or four months, and many clients only come in for a toner in between. That is the real advantage of freehand technique, and why it costs less over time.
+Hair grows about a centimeter a month. With full color or a base, the root shows at four to six weeks, and that is when a root touch-up ($1,050) goes in. With balayage or babylights the grow-out is soft by design: you can stretch it to three or four months, and many clients only come in for a toner in between. That is the real advantage of freehand technique, and why it costs less over time.
 
 ## The three smoothing services, compared
 
@@ -30,9 +30,9 @@ They are not the same, and choosing wrong is expensive. Here is the difference:
 | --- | --- | --- | --- | --- |
 | Nanoplasty | $2,900 | 2 h | Genuinely straightens, formaldehyde-free. Restructures the fiber. | You want straight, glossy hair for several months. |
 | Brazilian Blowout | $2,900 | 2 h | This is the keratin treatment. Seals the cuticle and cuts frizz while keeping movement. | You want frizz control without losing your natural wave. |
-| Hair botox | $2,090 | 1 h | Does not straighten: it fills and repairs. | Your hair is porous or damaged from bleaching. |
+| Hair botox | $2,200 | 1 h | Does not straighten: it fills and repairs. | Your hair is porous or damaged from bleaching. |
 
-If you are not sure which one applies, send us a photo on WhatsApp. Sometimes the honest answer is a $605 deep hydrating treatment rather than a $2,900 smoothing service — and we would rather tell you that than overcharge you.
+If you are not sure which one applies, send us a photo on WhatsApp. Sometimes the honest answer is a $650 deep hydrating treatment rather than a $2,900 smoothing service — and we would rather tell you that than overcharge you.
 
 ## Split Ender: cutting only the split end
 

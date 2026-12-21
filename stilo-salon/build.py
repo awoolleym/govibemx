@@ -109,21 +109,21 @@ PRICES = {
 "cabello": {
   "es": "Corte, Color y Peinado", "en": "Cut, Color & Styling",
   "items": [
-    ("Corte Dama", "Women's Haircut", "385", "30 min", "con moldeado", "with blow-dry shaping"),
+    ("Corte Dama", "Women's Haircut", "390", "30 min", "con moldeado", "with blow-dry shaping"),
     ("Corte Dama", "Women's Haircut", "490", "30 min", "con lavado y peinado", "with wash and style"),
-    ("Corte Caballero", "Men's Haircut", "270", "30 min", "", ""),
-    ("Corte Niño / Niña", "Children's Haircut", "225", "30 min", "", ""),
-    ("Tinte", "Full Color", "~930", "1 h 15", "a partir del hombro", "shoulder length and up"),
-    ("Retoque de Raíz", "Root Touch-Up", "1,045", "1 h 15", "", ""),
-    ("Matiz", "Toner", "~1,045", "1 h 15", "a partir del hombro", "shoulder length and up"),
-    ("Baño de Color", "Color Gloss", "~1,045", "1 h 15", "a partir del hombro", "shoulder length and up"),
-    ("Balayage", "Balayage", "~2,670", "3 h", "a partir del hombro", "shoulder length and up"),
-    ("Babylights", "Babylights", "~2,670", "3 h", "a partir del hombro", "shoulder length and up"),
-    ("Base", "Base Color", "~1,395", "2 h", "a partir del hombro", "shoulder length and up"),
+    ("Corte Caballero", "Men's Haircut", "290", "30 min", "", ""),
+    ("Corte Niño / Niña", "Children's Haircut", "230", "30 min", "", ""),
+    ("Tinte", "Full Color", "~950", "1 h 15", "a partir del hombro", "shoulder length and up"),
+    ("Retoque de Raíz", "Root Touch-Up", "1,050", "1 h 15", "", ""),
+    ("Matiz", "Toner", "~1,050", "1 h 15", "a partir del hombro", "shoulder length and up"),
+    ("Baño de Color", "Color Gloss", "~1,050", "1 h 15", "a partir del hombro", "shoulder length and up"),
+    ("Balayage", "Balayage", "~2,800", "3 h", "a partir del hombro", "shoulder length and up"),
+    ("Babylights", "Babylights", "~2,800", "3 h", "a partir del hombro", "shoulder length and up"),
+    ("Base", "Base Color", "~1,500", "2 h", "a partir del hombro", "shoulder length and up"),
     ("Split Ender", "Split Ender", "~700", "1 h", "elimina puntas abiertas", "removes split ends"),
     ("Alto Peinado", "Updo", "~700", "30 min", "", ""),
-    ("Alaciado o Moldeado con Secadora", "Blow-Dry Styling", "~325", "1 h", "a partir del hombro", "shoulder length and up"),
-    ("Alaciado Express", "Express Straightening", "~325", "1 h", "a partir del hombro", "shoulder length and up")]},
+    ("Alaciado o Moldeado con Secadora", "Blow-Dry Styling", "~330", "1 h", "a partir del hombro", "shoulder length and up"),
+    ("Alaciado Express", "Express Straightening", "~330", "1 h", "a partir del hombro", "shoulder length and up")]},
 "tratamientos": {
   "es": "Tratamientos y Alisados", "en": "Treatments & Smoothing",
   "items": [
@@ -131,8 +131,8 @@ PRICES = {
     ("Brazilian Blowout", "Brazilian Blowout", "~2,900", "2 h",
      "el tratamiento de keratina · a partir del hombro",
      "the keratin treatment · shoulder length and up"),
-    ("Botox Capilar", "Hair Botox", "~2,090", "1 h", "a partir del hombro", "shoulder length and up"),
-    ("Tratamiento Profundo Hidratante", "Deep Hydrating Treatment", "~605", "1 h", "a partir del hombro", "shoulder length and up"),
+    ("Botox Capilar", "Hair Botox", "~2,200", "1 h", "a partir del hombro", "shoulder length and up"),
+    ("Tratamiento Profundo Hidratante", "Deep Hydrating Treatment", "~650", "1 h", "a partir del hombro", "shoulder length and up"),
     ("Ampolleta Hidratante Alfa Parf", "Alfaparf Hydrating Ampoule", "260", "", "", "")]},
 "mani-pedi": {
   "es": "Manicure y Pedicure", "en": "Manicure & Pedicure",
@@ -141,69 +141,69 @@ PRICES = {
     ("Manicure Spa", "Spa Manicure", "260", "", "sales, exfoliación, masaje y esmalte", "salts, exfoliation, massage and polish"),
     ("Manicure Express con Gel", "Express Manicure with Gel", "290", "", "drill, limado y gel hasta 2 tonos lisos", "drill, file and gel up to 2 solid shades"),
     ("Manicure Spa + Gel", "Spa Manicure + Gel", "410", "", "spa completo con gel hasta 2 tonos", "full spa with gel up to 2 shades"),
-    ("Pedicure Ruso", "Russian Pedicure", "385", "", "", ""),
+    ("Pedicure Ruso", "Russian Pedicure", "390", "", "", ""),
     ("Pedicure Spa", "Spa Pedicure", "420", "", "tina con sales, limado de talón, masaje y esmalte", "salt soak, heel filing, massage and polish"),
-    ("Pedicure Spa + Gel", "Spa Pedicure + Gel", "525", "", "spa completo con gel hasta 2 tonos", "full spa with gel up to 2 shades"),
+    ("Pedicure Spa + Gel", "Spa Pedicure + Gel", "530", "", "spa completo con gel hasta 2 tonos", "full spa with gel up to 2 shades"),
     ("Paquete Mani Spa + Pedi Spa con Gel", "Spa Mani + Pedi Package with Gel", "870", "", "ambos servicios con gel hasta 2 tonos lisos", "both services with gel up to 2 solid shades")]},
 "gel-esmalte": {
   "es": "Gel, Esmalte y Vitaminas", "en": "Gel, Polish & Nail Vitamins",
   "items": [
-    ("Gel Manos", "Gel — Hands", "210", "", "hasta 2 tonos lisos · tono adicional $25", "up to 2 solid shades · extra shade $25"),
-    ("Gel Pies", "Gel — Feet", "260", "", "hasta 2 tonos lisos · tono adicional $25", "up to 2 solid shades · extra shade $25"),
-    ("Esmalte", "Regular Polish", "175", "", "hasta 2 tonos lisos · tono adicional $15", "up to 2 solid shades · extra shade $15"),
-    ("Retiro de Gel", "Gel Removal", "120", "", "", ""),
-    ("Calcio", "Calcium", "175", "", "fortalece la uña natural", "strengthens the natural nail"),
-    ("Calcio + Gel", "Calcium + Gel", "325", "", "hasta 2 tonos lisos", "up to 2 solid shades"),
-    ("Rubber", "Rubber Base", "175", "", "cubre imperfecciones y da volumen a uñas débiles", "covers imperfections, adds body to weak nails"),
-    ("Vitamina", "Nail Vitamin", "175", "", "protege y fortalece la uña natural", "protects and strengthens the natural nail")]},
+    ("Gel Manos", "Gel — Hands", "220", "", "hasta 2 tonos lisos · tono adicional $30", "up to 2 solid shades · extra shade $30"),
+    ("Gel Pies", "Gel — Feet", "260", "", "hasta 2 tonos lisos · tono adicional $30", "up to 2 solid shades · extra shade $30"),
+    ("Esmalte", "Regular Polish", "180", "", "hasta 2 tonos lisos · tono adicional $30", "up to 2 solid shades · extra shade $30"),
+    ("Retiro de Gel", "Gel Removal", "80", "", "", ""),
+    ("Calcio", "Calcium", "180", "", "fortalece la uña natural", "strengthens the natural nail"),
+    ("Calcio + Gel", "Calcium + Gel", "330", "", "hasta 2 tonos lisos", "up to 2 solid shades"),
+    ("Rubber", "Rubber Base", "180", "", "cubre imperfecciones y da volumen a uñas débiles", "covers imperfections, adds body to weak nails"),
+    ("Vitamina", "Nail Vitamin", "180", "", "protege y fortalece la uña natural", "protects and strengthens the natural nail")]},
 "unas": {
   "es": "Acrílico y Esculturales", "en": "Acrylic & Sculpted Nails",
   "items": [
-    ("Acrílico sobre uña natural", "Acrylic over Natural Nail", "~465", "", "", ""),
+    ("Acrílico sobre uña natural", "Acrylic over Natural Nail", "~480", "", "", ""),
     ("Retoque de Acrílico", "Acrylic Fill", "~410", "", "", ""),
     ("Uña Escultural con Gel", "Sculpted Gel Nail", "~580", "", "hasta el #2, hasta 2 tonos lisos", "up to length #2, up to 2 solid shades"),
-    ("Retoque Escultural con Gel", "Sculpted Gel Fill", "~465", "", "hasta el #2, hasta 2 tonos lisos", "up to length #2, up to 2 solid shades"),
-    ("Uña Tip con Gel", "Gel Tip Nail", "~525", "", "hasta el #2, hasta 2 tonos lisos", "up to length #2, up to 2 solid shades"),
+    ("Retoque Escultural con Gel", "Sculpted Gel Fill", "~480", "", "hasta el #2, hasta 2 tonos lisos", "up to length #2, up to 2 solid shades"),
+    ("Uña Tip con Gel", "Gel Tip Nail", "~530", "", "hasta el #2, hasta 2 tonos lisos", "up to length #2, up to 2 solid shades"),
     ("Retoque de Uña Tip con Gel", "Gel Tip Fill", "~410", "", "hasta el #3, hasta 2 tonos lisos", "up to length #3, up to 2 solid shades"),
-    ("Soft Gel", "Soft Gel Extensions", "700", "", "hasta 2 tonos lisos", "up to 2 solid shades"),
-    ("Acripie", "Acrylic — Toes", "~445", "", "", ""),
-    ("Retiro de Acrílico", "Acrylic Removal", "120", "", "", ""),
-    ("Retiro de Soft Gel + Aplicación Nueva", "Soft Gel Removal + New Set", "120", "", "con nueva aplicación", "with a new application"),
-    ("Retiro de Soft Gel", "Soft Gel Removal", "175", "", "sin nueva aplicación", "without a new application")]},
+    ("Soft Gel", "Soft Gel Extensions", "600", "", "hasta 2 tonos lisos", "up to 2 solid shades"),
+    ("Acripie", "Acrylic — Toes", "~450", "", "", ""),
+    ("Retiro de Acrílico", "Acrylic Removal", "150", "", "", ""),
+    ("Retiro de Soft Gel + Aplicación Nueva", "Soft Gel Removal + New Set", "100", "", "con nueva aplicación", "with a new application"),
+    ("Retiro de Soft Gel", "Soft Gel Removal", "150", "", "sin nueva aplicación", "without a new application")]},
 "pestanas": {
   "es": "Extensiones de Pestañas", "en": "Eyelash Extensions",
   "items": [
-    ("Extensiones 1x1", "Classic 1x1 Set", "870", "1 h 30", "técnica clásica, una extensión por pestaña", "classic technique, one extension per lash"),
-    ("Extensiones Flat", "Flat Set", "930", "1 h 30", "más ligeras, mayor superficie de adhesión", "lighter, larger bonding surface"),
-    ("Extensiones YY", "YY Set", "1,160", "1 h 30", "efecto de mayor densidad", "denser look"),
-    ("Extensiones Híbridas", "Hybrid Set", "1,280", "2 h", "mezcla de clásico y volumen", "mix of classic and volume"),
-    ("Extensiones Volumen Ruso", "Russian Volume Set", "1,395", "2 h", "máxima densidad", "maximum density"),
-    ("Retoque 1x1", "Classic 1x1 Fill", "525", "", "mínimo 50% de pestaña, antes de 21 días", "at least 50% retention, within 21 days"),
-    ("Retoque Flat", "Flat Fill", "580", "", "mínimo 50% de pestaña, antes de 21 días", "at least 50% retention, within 21 days"),
-    ("Retoque YY", "YY Fill", "640", "", "mínimo 50% de pestaña, antes de 21 días", "at least 50% retention, within 21 days"),
-    ("Retoque Híbridas", "Hybrid Fill", "640", "", "de 50% a 30% de pestaña, antes de 21 días", "50%–30% retention, within 21 days"),
-    ("Retoque Volumen Ruso", "Russian Volume Fill", "755", "", "mínimo 50% de pestaña, antes de 21 días", "at least 50% retention, within 21 days"),
-    ("Retoque de Trabajo Externo", "Fill on Outside Work", "~580", "", "según la técnica que traigas", "depending on the technique applied elsewhere"),
-    ("Lifting de Pestañas", "Lash Lift", "525", "", "incluye tinte y keratina", "includes tint and keratin"),
-    ("Retiro de Pestañas", "Lash Removal", "235", "", "sin nueva aplicación", "without a new application"),
-    ("Retiro + Aplicación Nueva", "Removal + New Set", "175", "", "retiro cuando pasaron más de 21 días y se aplica set nuevo", "removal past 21 days, when a new set is applied")]},
+    ("Extensiones 1x1", "Classic 1x1 Set", "900", "1 h 30", "técnica clásica, una extensión por pestaña", "classic technique, one extension per lash"),
+    ("Extensiones Flat", "Flat Set", "950", "1 h 30", "más ligeras, mayor superficie de adhesión", "lighter, larger bonding surface"),
+    ("Extensiones YY", "YY Set", "1,200", "1 h 30", "efecto de mayor densidad", "denser look"),
+    ("Extensiones Híbridas", "Hybrid Set", "1,300", "2 h", "mezcla de clásico y volumen", "mix of classic and volume"),
+    ("Extensiones Volumen Ruso", "Russian Volume Set", "1,400", "2 h", "máxima densidad", "maximum density"),
+    ("Retoque 1x1", "Classic 1x1 Fill", "550", "", "mínimo 50% de pestaña, antes de 21 días", "at least 50% retention, within 21 days"),
+    ("Retoque Flat", "Flat Fill", "600", "", "mínimo 50% de pestaña, antes de 21 días", "at least 50% retention, within 21 days"),
+    ("Retoque YY", "YY Fill", "650", "", "mínimo 50% de pestaña, antes de 21 días", "at least 50% retention, within 21 days"),
+    ("Retoque Híbridas", "Hybrid Fill", "650", "", "de 50% a 30% de pestaña, antes de 21 días", "50%–30% retention, within 21 days"),
+    ("Retoque Volumen Ruso", "Russian Volume Fill", "800", "", "mínimo 50% de pestaña, antes de 21 días", "at least 50% retention, within 21 days"),
+    ("Retoque de Trabajo Externo", "Fill on Outside Work", "~600", "", "según la técnica que traigas", "depending on the technique applied elsewhere"),
+    ("Lifting de Pestañas", "Lash Lift", "530", "", "incluye tinte y keratina", "includes tint and keratin"),
+    ("Retiro de Pestañas", "Lash Removal", "250", "", "sin nueva aplicación", "without a new application"),
+    ("Retiro + Aplicación Nueva", "Removal + New Set", "180", "", "retiro cuando pasaron más de 21 días y se aplica set nuevo", "removal past 21 days, when a new set is applied")]},
 "cejas": {
   "es": "Cejas", "en": "Brows",
   "items": [
-    ("Diseño de Ceja", "Brow Design", "525", "", "perfilado, diseño y laminación", "shaping, design and lamination"),
+    ("Diseño de Ceja", "Brow Design", "530", "", "perfilado, diseño y laminación", "shaping, design and lamination"),
     ("Laminado de Ceja", "Brow Lamination", "580", "", "perfilado y laminación", "shaping and lamination"),
-    ("Ceja con Cera", "Brow Wax", "260", "", "", "")]},
+    ("Ceja con Cera", "Brow Wax", "280", "", "", "")]},
 "depilacion": {
   "es": "Depilación con Cera y Maquillaje", "en": "Waxing & Makeup",
   "items": [
-    ("Cara Completa", "Full Face", "560", "", "", ""),
-    ("Axilas", "Underarms", "325", "", "", ""),
-    ("Bigote", "Upper Lip", "210", "", "", ""),
-    ("Bozo", "Peach Fuzz", "210", "", "", ""),
-    ("Mentón", "Chin", "175", "", "", ""),
-    ("Patilla", "Sideburns", "140", "", "", ""),
-    ("Nariz", "Nose", "140", "", "", ""),
-    ("Maquillaje", "Makeup Application", "1,105", "", "", "")]},
+    ("Cara Completa", "Full Face", "580", "", "", ""),
+    ("Axilas", "Underarms", "330", "", "", ""),
+    ("Bigote", "Upper Lip", "220", "", "", ""),
+    ("Bozo", "Peach Fuzz", "220", "", "", ""),
+    ("Mentón", "Chin", "220", "", "", ""),
+    ("Patilla", "Sideburns", "150", "", "", ""),
+    ("Nariz", "Nose", "150", "", "", ""),
+    ("Maquillaje", "Makeup Application", "1,200", "", "", "")]},
 }
 
 T = {  # cadenas de interfaz
@@ -270,7 +270,7 @@ def img(base, w, h, alt, extra=""):
     return f'<picture><source srcset="/assets/{base}.webp" type="image/webp">{jpg}</picture>' 
 
 def money(p):
-    """'~2,300' -> ('desde', '$2,670')"""
+    """'~2,300' -> ('desde', '$2,800')"""
     return (True, "$" + p[1:]) if p.startswith("~") else (False, "$" + p)
 
 def table(keys, lang, nivel=3):
@@ -1042,10 +1042,10 @@ C = {
    ("Técnica al día", "Nanoplastia, botox capilar y Brazilian Blowout con producto profesional. Extensiones de pestañas en cinco técnicas distintas, desde el 1x1 clásico hasta el volumen ruso."),
    ("Tiempos reales", "Cada servicio de la lista incluye su duración. Un balayage son tres horas y lo decimos de frente, para que organices tu día sin sorpresas.")],
  "svc_cards": [
-   ("cabello", "Cabello", "Corte, tinte, balayage, babylights, matiz y peinado.", "desde $385", "/cabello.html", "Ver cabello y color"),
-   ("tratamientos", "Tratamientos", "Nanoplastia, Brazilian Blowout, botox capilar e hidratación profunda.", "desde $605", "/guia-color-y-alisados.html#alisados", "Ver tratamientos y alisados"),
-   ("unas", "Uñas", "Manicure y pedicure spa, gel, acrílico, esculturales y vitaminas.", "desde $175", "/unas.html", "Ver uñas, manicure y pedicure"),
-   ("pestanas", "Pestañas y Cejas", "Extensiones 1x1 a volumen ruso, lifting, laminado y diseño de ceja.", "desde $525", "/pestanas-y-cejas.html", "Ver pestañas y cejas")],
+   ("cabello", "Cabello", "Corte, tinte, balayage, babylights, matiz y peinado.", "desde $390", "/cabello.html", "Ver cabello y color"),
+   ("tratamientos", "Tratamientos", "Nanoplastia, Brazilian Blowout, botox capilar e hidratación profunda.", "desde $650", "/guia-color-y-alisados.html#alisados", "Ver tratamientos y alisados"),
+   ("unas", "Uñas", "Manicure y pedicure spa, gel, acrílico, esculturales y vitaminas.", "desde $180", "/unas.html", "Ver uñas, manicure y pedicure"),
+   ("pestanas", "Pestañas y Cejas", "Extensiones 1x1 a volumen ruso, lifting, laminado y diseño de ceja.", "desde $530", "/pestanas-y-cejas.html", "Ver pestañas y cejas")],
  "faq": [
    ("¿Cuál es su horario de atención?", "Lunes a viernes de 9:00 a 20:00 y sábados de 9:00 a 19:00. Domingos cerrado."),
    ("¿Dónde están ubicados?", "En Calle Guadalajara 70-B, Roma Norte, Cuauhtémoc, 06700, Ciudad de México. Estamos a unas cuadras del Metro Insurgentes."),
@@ -1067,10 +1067,10 @@ C = {
    ("Current technique", "Nanoplasty, hair botox and Brazilian Blowout with professional product. Eyelash extensions in five distinct techniques, from classic 1x1 to Russian volume."),
    ("Honest timing", "Every service on the list shows its duration. A balayage takes three hours and we say so up front, so you can plan your day.")],
  "svc_cards": [
-   ("cabello", "Hair", "Cuts, color, balayage, babylights, toner and styling.", "from $385", "/en/hair.html", "See hair and color"),
-   ("tratamientos", "Treatments", "Nanoplasty, Brazilian Blowout, hair botox and deep hydration.", "from $605", "/en/color-and-smoothing-guide.html#alisados", "See treatments and smoothing"),
-   ("unas", "Nails", "Spa manicure and pedicure, gel, acrylic, sculpted nails and vitamins.", "from $175", "/en/nails.html", "See nails, manicure and pedicure"),
-   ("pestanas", "Lashes & Brows", "Extensions from 1x1 to Russian volume, lifts, lamination and brow design.", "from $525", "/en/lashes-and-brows.html", "See lashes and brows")],
+   ("cabello", "Hair", "Cuts, color, balayage, babylights, toner and styling.", "from $390", "/en/hair.html", "See hair and color"),
+   ("tratamientos", "Treatments", "Nanoplasty, Brazilian Blowout, hair botox and deep hydration.", "from $650", "/en/color-and-smoothing-guide.html#alisados", "See treatments and smoothing"),
+   ("unas", "Nails", "Spa manicure and pedicure, gel, acrylic, sculpted nails and vitamins.", "from $180", "/en/nails.html", "See nails, manicure and pedicure"),
+   ("pestanas", "Lashes & Brows", "Extensions from 1x1 to Russian volume, lifts, lamination and brow design.", "from $530", "/en/lashes-and-brows.html", "See lashes and brows")],
  "faq": [
    ("What are your hours?", "Monday to Friday, 9:00 to 20:00, and Saturday, 9:00 to 19:00. Closed Sundays."),
    ("Where are you located?", "Calle Guadalajara 70-B, Roma Norte, Cuauhtémoc, 06700, Mexico City — a few blocks from Metro Insurgentes."),
@@ -1278,9 +1278,9 @@ def _pf_precio(grupo, nombre, lang):
     raise SystemExit(f'_pf_precio: no existe "{nombre}" en "{grupo}"')
 
 PF_ETI = {
- "es": {"balayage": ("Balayage", "desde $2,670"),
-        "rubios":   ("Rubios y babylights", "desde $2,670"),
-        "cafes":    ("Color y alisado", "desde $930"),
+ "es": {"balayage": ("Balayage", "desde $2,800"),
+        "rubios":   ("Rubios y babylights", "desde $2,800"),
+        "cafes":    ("Color y alisado", "desde $950"),
         "fantasia": ("Color fantasía", "cotización en el salón"),
         "diseno":   ("Uñas con diseño", "desde $290"),
         "tono":     ("Uñas de un tono", "desde $290"),
@@ -1289,9 +1289,9 @@ PF_ETI = {
         "hibrido":  ("Extensiones híbridas", _pf_precio("pestanas", "Extensiones Híbridas", "es")),
         "ruso":     ("Volumen ruso", _pf_precio("pestanas", "Extensiones Volumen Ruso", "es")),
         "pestanas": ("Extensiones de pestañas", _pf_precio("pestanas", "Extensiones 1x1", "es"))},
- "en": {"balayage": ("Balayage", "from $2,670"),
-        "rubios":   ("Blondes & babylights", "from $2,670"),
-        "cafes":    ("Color & smoothing", "from $930"),
+ "en": {"balayage": ("Balayage", "from $2,800"),
+        "rubios":   ("Blondes & babylights", "from $2,800"),
+        "cafes":    ("Color & smoothing", "from $950"),
         "fantasia": ("Fantasy color", "quoted in the salon"),
         "diseno":   ("Nail art", "from $290"),
         "tono":     ("Single-shade nails", "from $290"),
@@ -1938,7 +1938,7 @@ def home_body(lang):
     <div>
       <p class="eyebrow">{'Antes de agendar' if lang=='es' else 'Before you book'}</p>
       <h2>{'¿No sabes qué servicio necesitas?' if lang=='es' else 'Not sure which service you need?'}</h2>
-      <p class="lede">{'Pide una cita de valoración: mándanos una foto de tu cabello, tus uñas o tus pestañas por WhatsApp y te decimos qué te conviene, cuánto cuesta y cuánto tarda — antes de que reserves nada. Si la respuesta honesta es un tratamiento de $605 y no un alisado de $2,900, te lo vamos a decir.' if lang=='es' else 'Ask for a valuation: send us a photo of your hair, nails or lashes on WhatsApp and we will tell you what suits you, what it costs and how long it takes — before you book anything. If the honest answer is a $605 treatment rather than a $2,900 smoothing service, we will say so.'}</p>
+      <p class="lede">{'Pide una cita de valoración: mándanos una foto de tu cabello, tus uñas o tus pestañas por WhatsApp y te decimos qué te conviene, cuánto cuesta y cuánto tarda — antes de que reserves nada. Si la respuesta honesta es un tratamiento de $650 y no un alisado de $2,900, te lo vamos a decir.' if lang=='es' else 'Ask for a valuation: send us a photo of your hair, nails or lashes on WhatsApp and we will tell you what suits you, what it costs and how long it takes — before you book anything. If the honest answer is a $650 treatment rather than a $2,900 smoothing service, we will say so.'}</p>
     </div>
     <div class="btn-row">
       <a class="btn btn-wa" href="{WA_VALORA}" rel="noopener">{'Pedir mi valoración' if lang=='es' else 'Ask for my valuation'}</a>
@@ -2101,71 +2101,71 @@ SERVICE_PAGES = [
    keys=["cabello", "tratamientos"],
    es=dict(eyebrow="Cabello y color · Roma Norte",
      title="Corte, Color y Balayage en Roma Norte, CDMX | Stilo Salón",
-     desc="Corte dama desde $385, tinte desde $930, balayage desde $2,670, nanoplastia desde $2,900. Precios y duraciones publicados. Guadalajara 70-B, Roma Norte, CDMX.",
+     desc="Corte dama desde $390, tinte desde $950, balayage desde $2,800, nanoplastia desde $2,900. Precios y duraciones publicados. Guadalajara 70-B, Roma Norte, CDMX.",
      h1="Corte, color y tratamientos de cabello en Roma Norte",
      intro="Todo el trabajo de cabello que hacemos, con su precio y su duración real. Sin cotizaciones por mensaje privado y sin ajustes de último momento.",
      paras=[
       "En Stilo Salón trabajamos el cabello en tres frentes: <strong>corte</strong>, <strong>color</strong> y <strong>tratamiento</strong>. Cada uno tiene su propia lógica de tiempo y de producto, y por eso publicamos las duraciones junto a los precios. Un corte de dama con lavado y peinado son treinta minutos. Un balayage son tres horas. Saber eso de antemano te permite agendar sin que el día se te desacomode.",
-      "En <strong>corte</strong> manejamos dama, caballero y niños. La diferencia entre el corte con moldeado ($385) y el corte con lavado y peinado ($490) es justamente el lavado y el peinado terminado: si vienes con prisa o ya con el cabello lavado, el primero te sirve; si quieres salir lista, el segundo.",
-      "En <strong>color</strong> cubrimos desde lo más sencillo hasta lo más técnico. El <strong>retoque de raíz</strong> ($1,045) es el mantenimiento mensual de un color que ya traes. El <strong>tinte</strong> (desde $930) es color completo. El <strong>matiz</strong> y el <strong>baño de color</strong> (desde $1,045) corrigen o refrescan el tono sin levantar el color base. Y el <strong>balayage</strong> y los <strong>babylights</strong> (desde $2,670, tres horas) son técnicas de iluminación a mano alzada que crean dimensión natural, con crecimiento suave: no te dejan una línea de raíz marcada a las seis semanas.",
+      "En <strong>corte</strong> manejamos dama, caballero y niños. La diferencia entre el corte con moldeado ($390) y el corte con lavado y peinado ($490) es justamente el lavado y el peinado terminado: si vienes con prisa o ya con el cabello lavado, el primero te sirve; si quieres salir lista, el segundo.",
+      "En <strong>color</strong> cubrimos desde lo más sencillo hasta lo más técnico. El <strong>retoque de raíz</strong> ($1,050) es el mantenimiento mensual de un color que ya traes. El <strong>tinte</strong> (desde $950) es color completo. El <strong>matiz</strong> y el <strong>baño de color</strong> (desde $1,050) corrigen o refrescan el tono sin levantar el color base. Y el <strong>balayage</strong> y los <strong>babylights</strong> (desde $2,800, tres horas) son técnicas de iluminación a mano alzada que crean dimensión natural, con crecimiento suave: no te dejan una línea de raíz marcada a las seis semanas.",
       "Los precios de color marcados “desde” aplican de hombro hacia arriba. El cabello más largo o más denso lleva más producto y más tiempo, y el ajuste te lo decimos <strong>antes</strong> de empezar, con el espejo enfrente. Nunca al momento de cobrar.",
-      "En <strong id='tratamientos'>tratamientos y alisados</strong> trabajamos tres técnicas distintas, y la diferencia importa. La <strong>nanoplastia</strong> (desde $2,900) es un alisado sin formol que reestructura la fibra capilar y deja el cabello liso y con brillo por varios meses. El <strong>Brazilian Blowout</strong> (desde $2,900) es el que mucha gente pide como <strong>keratina</strong>: sella la cutícula y reduce el frizz manteniendo movimiento — no deja el cabello completamente lacio. El <strong>botox capilar</strong> (desde $2,090, una hora) no alisa: rellena y repara cabello poroso o maltratado por decoloración.",
-      "Si no sabes cuál te conviene, escríbenos por WhatsApp con una foto de tu cabello y te decimos con honestidad cuál sí y cuál no. A veces la respuesta es un <strong>tratamiento profundo hidratante</strong> de $605 y no un alisado de $2,900.",
+      "En <strong id='tratamientos'>tratamientos y alisados</strong> trabajamos tres técnicas distintas, y la diferencia importa. La <strong>nanoplastia</strong> (desde $2,900) es un alisado sin formol que reestructura la fibra capilar y deja el cabello liso y con brillo por varios meses. El <strong>Brazilian Blowout</strong> (desde $2,900) es el que mucha gente pide como <strong>keratina</strong>: sella la cutícula y reduce el frizz manteniendo movimiento — no deja el cabello completamente lacio. El <strong>botox capilar</strong> (desde $2,200, una hora) no alisa: rellena y repara cabello poroso o maltratado por decoloración.",
+      "Si no sabes cuál te conviene, escríbenos por WhatsApp con una foto de tu cabello y te decimos con honestidad cuál sí y cuál no. A veces la respuesta es un <strong>tratamiento profundo hidratante</strong> de $650 y no un alisado de $2,900.",
       "Todos nuestros servicios tienen <strong>72 horas de garantía</strong>: si algo no quedó como lo acordamos, regresas y lo corregimos sin costo. Y en compras desde $2,000 manejamos <strong>3 meses sin intereses</strong> con todas las tarjetas de crédito."]),
    en=dict(eyebrow="Hair & color · Roma Norte",
      title="Haircuts, Color & Balayage in Roma Norte | Stilo Salón",
-     desc="Women's cut from $385, color from $930, balayage from $2,670, nanoplasty from $2,900 MXN. Published prices and durations. Roma Norte, Mexico City.",
+     desc="Women's cut from $390, color from $950, balayage from $2,800, nanoplasty from $2,900 MXN. Published prices and durations. Roma Norte, Mexico City.",
      h1="Haircuts, color and hair treatments in Roma Norte",
      intro="All the hair work we do, with its real price and duration. No quotes by private message, and no last-minute adjustments.",
      paras=[
       "At Stilo Salón we work hair on three fronts: <strong>cutting</strong>, <strong>color</strong> and <strong>treatment</strong>. Each has its own logic of time and product, which is why we publish durations alongside prices. A women's cut with wash and style is thirty minutes. A balayage is three hours. Knowing that in advance lets you book without losing your day.",
-      "For <strong>cuts</strong> we serve women, men and children. The difference between the cut with blow-dry shaping ($385) and the cut with wash and style ($490) is exactly that — the wash and the finished style. If you are in a hurry or arrive with clean hair, the first works; if you want to walk out ready, take the second.",
-      "In <strong>color</strong> we cover everything from the simplest to the most technical. A <strong>root touch-up</strong> ($1,045) is monthly maintenance on color you already have. <strong>Full color</strong> (from $930) covers the whole head. <strong>Toner</strong> and <strong>color gloss</strong> (from $1,045) correct or refresh the tone without lifting the base. And <strong>balayage</strong> and <strong>babylights</strong> (from $2,670, three hours) are freehand lightening techniques that build natural dimension with a soft grow-out — no hard root line at six weeks.",
+      "For <strong>cuts</strong> we serve women, men and children. The difference between the cut with blow-dry shaping ($390) and the cut with wash and style ($490) is exactly that — the wash and the finished style. If you are in a hurry or arrive with clean hair, the first works; if you want to walk out ready, take the second.",
+      "In <strong>color</strong> we cover everything from the simplest to the most technical. A <strong>root touch-up</strong> ($1,050) is monthly maintenance on color you already have. <strong>Full color</strong> (from $950) covers the whole head. <strong>Toner</strong> and <strong>color gloss</strong> (from $1,050) correct or refresh the tone without lifting the base. And <strong>balayage</strong> and <strong>babylights</strong> (from $2,800, three hours) are freehand lightening techniques that build natural dimension with a soft grow-out — no hard root line at six weeks.",
       "Color prices marked “from” apply at shoulder length and above. Longer or denser hair takes more product and more time, and we tell you that adjustment <strong>before</strong> we begin, with the mirror in front of you. Never at the register.",
-      "In <strong id='tratamientos'>treatments and smoothing</strong> we work three distinct techniques, and the difference matters. <strong>Nanoplasty</strong> (from $2,900) is a formaldehyde-free smoothing service that restructures the hair fiber, leaving it straight and glossy for several months. <strong>Brazilian Blowout</strong> (from $2,900) is the one most people ask for as a <strong>keratin treatment</strong>: it seals the cuticle and cuts frizz while keeping movement — it does not leave hair perfectly flat. <strong>Hair botox</strong> (from $2,090, one hour) does not straighten: it fills and repairs porous hair damaged by bleaching.",
-      "If you are not sure which one suits you, message us on WhatsApp with a photo of your hair and we will tell you honestly which will work and which will not. Sometimes the answer is a $605 deep hydrating treatment rather than a $2,900 smoothing service.",
+      "In <strong id='tratamientos'>treatments and smoothing</strong> we work three distinct techniques, and the difference matters. <strong>Nanoplasty</strong> (from $2,900) is a formaldehyde-free smoothing service that restructures the hair fiber, leaving it straight and glossy for several months. <strong>Brazilian Blowout</strong> (from $2,900) is the one most people ask for as a <strong>keratin treatment</strong>: it seals the cuticle and cuts frizz while keeping movement — it does not leave hair perfectly flat. <strong>Hair botox</strong> (from $2,200, one hour) does not straighten: it fills and repairs porous hair damaged by bleaching.",
+      "If you are not sure which one suits you, message us on WhatsApp with a photo of your hair and we will tell you honestly which will work and which will not. Sometimes the answer is a $650 deep hydrating treatment rather than a $2,900 smoothing service.",
       "Every service carries a <strong>72-hour guarantee</strong>: if something did not turn out the way we agreed, come back and we will correct it at no cost. On purchases from $2,000 we offer <strong>3 interest-free monthly payments</strong> with any credit card."])),
  dict(key="nails", es_slug="/unas.html", en_slug="/en/nails.html",
    keys=["mani-pedi", "gel-esmalte", "unas"],
    es=dict(eyebrow="Uñas · Roma Norte",
      title="Uñas, Manicure y Pedicure en Roma Norte, CDMX | Stilo Salón",
-     desc="Manicure spa desde $260, gel desde $210, acrílico desde $465, esculturales desde $580. Paquete mani + pedi con gel $870. Roma Norte, CDMX.",
+     desc="Manicure spa desde $260, gel desde $220, acrílico desde $480, esculturales desde $580. Paquete mani + pedi con gel $870. Roma Norte, CDMX.",
      h1="Uñas, manicure y pedicure en Roma Norte",
      intro="Desde un esmalte sencillo hasta esculturales con gel. Toda la lista con precio, para que elijas sin preguntar.",
      paras=[
       "Nuestro servicio de uñas se divide en tres bloques: <strong>manicure y pedicure</strong>, <strong>gel y esmalte</strong>, y <strong>acrílico y esculturales</strong>. La diferencia entre ellos es sobre todo de duración del resultado y de cuidado de la uña natural.",
       "El <strong>manicure spa</strong> ($260) incluye tina con sales, exfoliación, masaje y esmalte — es el servicio completo de cuidado, no solo el color. Si quieres que dure más, el <strong>manicure spa + gel</strong> ($410) cambia el esmalte por gel, que aguanta entre dos y tres semanas sin despostillarse. El <strong>pedicure spa</strong> ($420) añade limado de talón y masaje de pies.",
       "Si vas a hacer manos y pies el mismo día, el <strong>paquete de mani spa + pedi spa con gel</strong> ($870) es la opción conveniente: los dos servicios completos con gel en ambos.",
-      "En <strong>gel y esmalte</strong> cobramos por separado cuando solo quieres el color: <strong>gel en manos</strong> ($210), <strong>gel en pies</strong> ($260) o <strong>esmalte tradicional</strong> ($175). Todos incluyen hasta dos tonos lisos; los tonos adicionales o los diseños tienen un costo extra pequeño que te decimos antes.",
-      "Las <strong>vitaminas</strong> (desde $175) son tratamientos para la uña natural, no color. El <strong>calcio</strong> fortalece, el <strong>rubber</strong> cubre imperfecciones y da cuerpo a uñas delgadas o débiles, y la <strong>vitamina</strong> protege mientras la uña se recupera. Si traes las uñas maltratadas después de mucho acrílico, empieza por aquí.",
-      "En <strong>acrílico y esculturales</strong> manejamos acrílico sobre uña natural (desde $465), uña escultural con gel (desde $580) y uña tip con gel (desde $525). Los retoques son más económicos que el juego completo y te recomendamos hacerlos cada tres o cuatro semanas: esperar más tiempo daña la uña natural. El <strong>retiro</strong> ($120) lo hacemos siempre con técnica, nunca arrancando.",
+      "En <strong>gel y esmalte</strong> cobramos por separado cuando solo quieres el color: <strong>gel en manos</strong> ($220), <strong>gel en pies</strong> ($260) o <strong>esmalte tradicional</strong> ($180). Todos incluyen hasta dos tonos lisos; los tonos adicionales o los diseños tienen un costo extra pequeño que te decimos antes.",
+      "Las <strong>vitaminas</strong> ($180) son tratamientos para la uña natural, no color. El <strong>calcio</strong> fortalece, el <strong>rubber</strong> cubre imperfecciones y da cuerpo a uñas delgadas o débiles, y la <strong>vitamina</strong> protege mientras la uña se recupera. Si traes las uñas maltratadas después de mucho acrílico, empieza por aquí.",
+      "En <strong>acrílico y esculturales</strong> manejamos acrílico sobre uña natural (desde $480), uña escultural con gel (desde $580) y uña tip con gel (desde $530). Los retoques son más económicos que el juego completo y te recomendamos hacerlos cada tres o cuatro semanas: esperar más tiempo daña la uña natural. El <strong>retiro</strong> ($150) lo hacemos siempre con técnica, nunca arrancando.",
       "Una nota honesta: no todas las manos necesitan acrílico. Si tu uña natural está en buen estado, un gel bien puesto se ve igual de bien y cuida más. Te lo vamos a decir.",
       "Las <strong>uñas en gel tienen 5 días de garantía</strong> — el resto de nuestros servicios, 72 horas. Si se te despostilla algo dentro de ese plazo, regresas y lo corregimos sin costo."]),
    en=dict(eyebrow="Nails · Roma Norte",
      title="Nails, Manicure & Pedicure in Roma Norte | Stilo Salón",
-     desc="Spa manicure from $260, gel from $210, acrylic from $465, sculpted nails from $580 MXN. Mani + pedi gel package $870. Roma Norte, Mexico City.",
+     desc="Spa manicure from $260, gel from $220, acrylic from $480, sculpted nails from $580 MXN. Mani + pedi gel package $870. Roma Norte, Mexico City.",
      h1="Nails, manicure and pedicure in Roma Norte",
      intro="From a simple polish to sculpted gel nails. The whole list with prices, so you can choose without asking.",
      paras=[
       "Our nail work splits into three blocks: <strong>manicure and pedicure</strong>, <strong>gel and polish</strong>, and <strong>acrylic and sculpted nails</strong>. The difference between them is mostly how long the result lasts and how it treats your natural nail.",
       "The <strong>spa manicure</strong> ($260) includes a salt soak, exfoliation, massage and polish — it is the full care service, not just color. If you want it to last longer, the <strong>spa manicure + gel</strong> ($410) swaps polish for gel, which holds two to three weeks without chipping. The <strong>spa pedicure</strong> ($420) adds heel filing and a foot massage.",
       "If you are doing hands and feet the same day, the <strong>spa mani + spa pedi package with gel</strong> ($870) is the convenient option: both full services with gel on each.",
-      "In <strong>gel and polish</strong> we charge separately when you only want color: <strong>gel on hands</strong> ($210), <strong>gel on feet</strong> ($260) or <strong>regular polish</strong> ($175). All include up to two solid shades; additional shades or designs carry a small extra cost that we tell you beforehand.",
-      "<strong>Nail vitamins</strong> (from $175) are treatments for the natural nail, not color. <strong>Calcium</strong> strengthens, <strong>rubber base</strong> covers imperfections and adds body to thin or weak nails, and <strong>nail vitamin</strong> protects while the nail recovers. If your nails are worn down after a long stretch of acrylic, start here.",
-      "In <strong>acrylic and sculpted nails</strong> we offer acrylic over the natural nail (from $465), sculpted gel nails (from $580) and gel tips (from $525). Fills cost less than a full set, and we recommend them every three or four weeks — waiting longer damages the natural nail. <strong>Removal</strong> ($120) is always done properly, never by prying.",
+      "In <strong>gel and polish</strong> we charge separately when you only want color: <strong>gel on hands</strong> ($220), <strong>gel on feet</strong> ($260) or <strong>regular polish</strong> ($180). All include up to two solid shades; additional shades or designs carry a small extra cost that we tell you beforehand.",
+      "<strong>Nail vitamins</strong> ($180) are treatments for the natural nail, not color. <strong>Calcium</strong> strengthens, <strong>rubber base</strong> covers imperfections and adds body to thin or weak nails, and <strong>nail vitamin</strong> protects while the nail recovers. If your nails are worn down after a long stretch of acrylic, start here.",
+      "In <strong>acrylic and sculpted nails</strong> we offer acrylic over the natural nail (from $480), sculpted gel nails (from $580) and gel tips (from $530). Fills cost less than a full set, and we recommend them every three or four weeks — waiting longer damages the natural nail. <strong>Removal</strong> ($150) is always done properly, never by prying.",
       "One honest note: not every hand needs acrylic. If your natural nail is in good shape, a well-applied gel looks just as good and treats it better. We will tell you so.",
       "<strong>Gel nails carry a 5-day guarantee</strong> — every other service, 72 hours. If anything chips within that window, come back and we will fix it at no cost."])),
  dict(key="lashes", es_slug="/pestanas-y-cejas.html", en_slug="/en/lashes-and-brows.html",
    keys=["pestanas", "cejas", "depilacion"],
    es=dict(eyebrow="Pestañas y cejas · Roma Norte",
      title="Extensiones de Pestañas y Cejas en Roma Norte | Stilo Salón",
-     desc="Extensiones de pestañas desde $870: 1x1, flat, YY, híbridas y volumen ruso. Lifting $525, laminado de ceja $580. Roma Norte, CDMX. Citas: 55 2299 3258.",
+     desc="Extensiones de pestañas desde $900: 1x1, flat, YY, híbridas y volumen ruso. Lifting $530, laminado de ceja $580. Roma Norte, CDMX. Citas: 55 2299 3258.",
      h1="Extensiones de pestañas y diseño de cejas en Roma Norte",
      intro="¿Quieres saber cuánto cuestan? ¿Qué técnicas existen? ¿Cuál es apta para ti? ¿Cuánto duran? Aquí está toda la información detallada de esta maravillosa forma de lucir unos ojos y unas cejas de impacto.",
      paras=[]),
    en=dict(eyebrow="Lashes & brows · Roma Norte",
      title="Eyelash Extensions & Brows in Roma Norte | Stilo Salón",
-     desc="Eyelash extensions from $870 MXN: classic 1x1, flat, YY, hybrid and Russian volume. Lash lift $525, brow lamination $580. Roma Norte, Mexico City.",
+     desc="Eyelash extensions from $900 MXN: classic 1x1, flat, YY, hybrid and Russian volume. Lash lift $530, brow lamination $580. Roma Norte, Mexico City.",
      h1="Eyelash extensions and brow design in Roma Norte",
      intro="Want to know what they cost? Which techniques exist? Which one suits you? How long they last? Here is everything you need to know about this wonderful way to get eyes and brows with real impact.",
      paras=[]))]
@@ -2176,35 +2176,35 @@ SERVICE_PAGES = [
 # cuidan") que hoy no capturan.
 # ─────────────────────────────────────────────────────────────────────────────
 TECNICAS = [
- dict(id="tecnica-1x1", precio="$870", dur="1 hora 30 minutos", retoque="$525",
+ dict(id="tecnica-1x1", precio="$900", dur="1 hora 30 minutos", retoque="$550",
    es=dict(n="Técnica 1x1 o clásica",
      q="Se coloca una extensión por cada una de tus pestañas naturales. Es set completo, así que lo tupido depende de la cantidad de pestaña que tengas.",
      p="Es la técnica de entrada y la más natural. Si nunca has usado extensiones, empieza aquí."),
    en=dict(n="Classic 1x1",
      q="One extension on each of your natural lashes. It is a full set, so how dense it looks depends on how much natural lash you have.",
      p="This is the entry technique and the most natural. If you have never worn extensions, start here.")),
- dict(id="tecnica-flat", precio="$930", dur="1 hora 30 minutos", retoque="$580",
+ dict(id="tecnica-flat", precio="$950", dur="1 hora 30 minutos", retoque="$600",
    es=dict(n="Técnica flat",
      q="Usa una fibra de base plana que abraza tu pestaña natural en lugar de apoyarse en un punto.",
      p="Pesa menos y se adhiere mejor, por eso funciona bien si tienes la pestaña delgada o quebradiza."),
    en=dict(n="Flat",
      q="Uses a flat-based fiber that wraps your natural lash instead of resting on a single point.",
      p="It weighs less and bonds better, so it works well if your lashes are fine or brittle.")),
- dict(id="tecnica-yy", precio="$1,160", dur="1 hora 30 minutos", retoque="$640",
+ dict(id="tecnica-yy", precio="$1,200", dur="1 hora 30 minutos", retoque="$650",
    es=dict(n="Técnica YY",
      q="Fibras entrelazadas en forma de Y: cada extensión cubre el doble sin pesar el doble.",
      p="Da sensación de mayor densidad sin cargar la pestaña natural. Buen punto medio entre el 1x1 y el volumen."),
    en=dict(n="YY",
      q="Y-shaped interlaced fibers: each extension covers twice the area without twice the weight.",
      p="It creates a denser look without loading the natural lash. A good middle ground between classic and volume.")),
- dict(id="tecnica-hibrida", precio="$1,280", dur="2 horas", retoque="$640",
+ dict(id="tecnica-hibrida", precio="$1,300", dur="2 horas", retoque="$650",
    es=dict(n="Técnica híbrida",
      q="Combina 1x1 y volumen: se coloca una extensión clásica y un grupo de volumen, alternando.",
      p="Se ven más tupidas aunque no tengas mucha pestaña natural. Es el punto medio, y la que más nos piden."),
    en=dict(n="Hybrid",
      q="Combines 1x1 and volume: one classic extension and one volume fan, alternating.",
      p="Looks fuller even without much natural lash. It is the middle ground, and the set we are asked for most.")),
- dict(id="tecnica-volumen", precio="$1,395", dur="2 horas", retoque="$755",
+ dict(id="tecnica-volumen", precio="$1,400", dur="2 horas", retoque="$800",
    es=dict(n="Técnica volumen ruso",
      q="Se colocan tres extensiones por cada pestaña tuya, en abanico.",
      p="No la recomendamos si antes no usaste híbridas o clásicas: hay que ir preparando tu pestaña para el peso."),
@@ -2265,11 +2265,11 @@ def lash_guide(lang):
     out.append('<p>' + ("El retoque se cobra <strong>a evaluación de la lashista</strong>, según tus cuidados, tu crecimiento y "
         "cuánta pestaña conserves: necesitas al menos el <strong>50%</strong> puesta. "
         "Pasados los <strong>21 días</strong> ya no es retoque — la mayor parte de las extensiones se habrá caído, "
-        "así que se cobra retiro ($175) más aplicación nueva."
+        "así que se cobra retiro ($180) más aplicación nueva."
         if es else
         "The fill is priced <strong>at the lash artist's assessment</strong>, based on your aftercare, your growth and how much "
         "lash you still have: you need at least <strong>50%</strong> retention. Past <strong>21 days</strong> it is no longer a "
-        "fill — most extensions will have shed — so it is charged as removal ($175) plus a new set.") + '</p>')
+        "fill — most extensions will have shed — so it is charged as removal ($180) plus a new set.") + '</p>')
     out.append(f'<h2>{"Cuidados de tus extensiones" if es else "Caring for your extensions"}</h2>')
     out.append("<ul>" + "".join(f"<li>{e(c)}</li>" for c in CUIDADOS[lang]) + "</ul>")
     out.append('<p>' + ("La duración de tus extensiones depende directamente del cuidado que les des. "
@@ -2277,7 +2277,7 @@ def lash_guide(lang):
         if es else
         "How long your extensions last depends directly on how you care for them. Well cared for and filled on "
         "schedule, they last as long as you want them to.") + '</p>')
-    out.append(f'<h2>{"Lifting de pestañas — $525" if es else "Lash lift — $525"}</h2>')
+    out.append(f'<h2>{"Lifting de pestañas — $530" if es else "Lash lift — $530"}</h2>')
     out.append('<p>' + ("El lifting eleva tu <strong>pestaña natural desde la raíz</strong> para dar un efecto natural. "
         "No se usa pelo sintético: el proceso va con pigmento y keratina, así que no daña la pestaña. "
         "Incluye tinte negro y dura entre <strong>mes y medio y dos meses</strong>, según la persona y sus cuidados. "
@@ -2289,18 +2289,18 @@ def lash_guide(lang):
         "can repeat it as often as you like.") + '</p>')
     out.append("<ul>" + "".join(f"<li>{e(c)}</li>" for c in CUIDADOS_LIFT[lang]) + "</ul>")
     out.append(f'<h2>{"Cejas: diseño y laminado" if es else "Brows: design and lamination"}</h2>')
-    out.append('<p>' + ("El <strong>diseño de ceja</strong> ($525) combina trazado, depilación y planchado, mapeado a tu rostro. "
+    out.append('<p>' + ("El <strong>diseño de ceja</strong> ($530) combina trazado, depilación y planchado, mapeado a tu rostro. "
         "El <strong>laminado de ceja</strong> ($580) sigue el mismo proceso, pero el planchado va <strong>hacia arriba</strong>, "
         "que es lo que da el efecto de ceja más poblada y peinada. Si sólo quieres perfilar y quitar lo que sobra, la "
-        "<strong>ceja con cera</strong> ($260) hace eso y nada más."
+        "<strong>ceja con cera</strong> ($280) hace eso y nada más."
         if es else
-        "<strong>Brow design</strong> ($525) combines mapping, waxing and pressing, shaped to your face. "
+        "<strong>Brow design</strong> ($530) combines mapping, waxing and pressing, shaped to your face. "
         "<strong>Brow lamination</strong> ($580) follows the same process, but the hair is pressed <strong>upward</strong>, "
         "which is what creates the fuller, brushed-up look. If you only want it shaped and tidied, a "
-        "<strong>brow wax</strong> ($260) does that and nothing else.") + '</p>')
-    out.append('<p class="muted">' + ("También hacemos depilación con cera de rostro y axilas, y maquillaje ($1,105) para eventos. "
+        "<strong>brow wax</strong> ($280) does that and nothing else.") + '</p>')
+    out.append('<p class="muted">' + ("También hacemos depilación con cera de rostro y axilas, y maquillaje ($1,200) para eventos. "
         "La lista completa está abajo."
-        if es else "We also offer facial and underarm waxing, and makeup application ($1,105) for events. "
+        if es else "We also offer facial and underarm waxing, and makeup application ($1,200) for events. "
         "The full list is below.") + '</p>')
     return "\n".join(out)
 
@@ -2313,7 +2313,7 @@ def lash_faq_ld(lang):
            ("¿Cada cuándo tengo que retocar?",
             "Cada dos o tres semanas. Necesitas conservar al menos el 50% de la pestaña puesta. Pasados 21 días ya no aplica retoque: se cobra retiro más aplicación nueva."),
            ("¿Qué técnica me conviene si es mi primera vez?",
-            "La técnica 1x1 o clásica, de $870. El volumen ruso no se recomienda si antes no usaste híbridas o clásicas, porque hay que preparar tu pestaña para el peso."),
+            "La técnica 1x1 o clásica, de $900. El volumen ruso no se recomienda si antes no usaste híbridas o clásicas, porque hay que preparar tu pestaña para el peso."),
            ("¿Puedo usar rímel con extensiones?",
             "No. Con extensiones no se usa rímel. Con lifting de pestañas sí, después de las primeras 24 horas."),
            ("¿Cuánto dura el lifting de pestañas?",
@@ -2326,7 +2326,7 @@ def lash_faq_ld(lang):
            ("How often do I need a fill?",
             "Every two to three weeks. You need to keep at least 50% retention. Past 21 days a fill no longer applies: it is charged as removal plus a new set."),
            ("Which technique should I choose for my first time?",
-            "Classic 1x1, at $870. Russian volume is not recommended unless you have worn hybrid or classic first, because the natural lash needs to be prepared for the weight."),
+            "Classic 1x1, at $900. Russian volume is not recommended unless you have worn hybrid or classic first, because the natural lash needs to be prepared for the weight."),
            ("Can I wear mascara with extensions?",
             "No. Mascara is not used with extensions. With a lash lift you can, after the first 24 hours."),
            ("How long does a lash lift last?",
@@ -2350,28 +2350,28 @@ def hair_guide(lang):
       "El <strong>balayage</strong> se pinta a mano alzada, barriendo el color de medios a puntas: deja una transición suave "
       "y crece sin línea marcada, por eso aguanta meses sin retoque. Los <strong>babylights</strong> son mechones muy finos "
       "tomados desde la raíz, que imitan el aclarado natural del sol en el cabello de un niño — se ven más parejos y "
-      "menos contrastados que el balayage. Ambos toman tres horas y arrancan en $2,670."
+      "menos contrastados que el balayage. Ambos toman tres horas y arrancan en $2,800."
       if es else
       "These are the three we get asked about most, and they get confused constantly. "
       "<strong>Balayage</strong> is painted freehand, sweeping color from mid-length to ends: it leaves a soft transition and grows "
       "out without a hard line, which is why it holds for months between appointments. <strong>Babylights</strong> are very fine "
       "sections taken from the root, imitating the way sun naturally lightens a child's hair — more even and less contrasted "
-      "than balayage. Both take three hours and start at $2,670.") + '</p>')
+      "than balayage. Both take three hours and start at $2,800.") + '</p>')
     o.append('<p>' + ("El <strong>matiz</strong> no aclara: neutraliza. Es lo que quita el amarillo o el naranja que aparece semanas "
       "después de un aclarado, y por eso suele ir después de un balayage, no en lugar de él. El <strong>baño de color</strong> "
-      "deposita tono y brillo sin levantar la base. Los dos arrancan en $1,045 y toman hora y cuarto."
+      "deposita tono y brillo sin levantar la base. Los dos arrancan en $1,050 y toman hora y cuarto."
       if es else
       "<strong>Toner</strong> does not lighten — it neutralizes. It is what removes the yellow or orange that appears weeks after "
       "lightening, which is why it usually follows a balayage rather than replacing it. A <strong>color gloss</strong> deposits tone "
-      "and shine without lifting the base. Both start at $1,045 and take an hour and fifteen.") + '</p>')
+      "and shine without lifting the base. Both start at $1,050 and take an hour and fifteen.") + '</p>')
     o.append(f'<h2>{"Cada cuándo retocar la raíz" if es else "How often to touch up your roots"}</h2>')
     o.append('<p>' + ("El cabello crece alrededor de un centímetro al mes. Con un <strong>tinte global</strong> o una <strong>base</strong>, "
-      "la raíz se nota a las cuatro o seis semanas y ahí va el <strong>retoque de raíz</strong> ($1,045). Con balayage o babylights "
+      "la raíz se nota a las cuatro o seis semanas y ahí va el <strong>retoque de raíz</strong> ($1,050). Con balayage o babylights "
       "el crecimiento es suave por diseño: puedes estirarlo a tres o cuatro meses, y muchas clientas solo entran a matiz "
       "en medio. Esa es la ventaja real de las técnicas a mano alzada, y la razón por la que a la larga salen más baratas."
       if es else
       "Hair grows about a centimeter a month. With <strong>full color</strong> or a <strong>base</strong>, the root shows at four to six "
-      "weeks, and that is when a <strong>root touch-up</strong> ($1,045) goes in. With balayage or babylights the grow-out is soft by "
+      "weeks, and that is when a <strong>root touch-up</strong> ($1,050) goes in. With balayage or babylights the grow-out is soft by "
       "design: you can stretch it to three or four months, and many clients only come in for a toner in between. That is the "
       "real advantage of freehand technique, and why it costs less over time.") + '</p>')
     o.append(f'<h2 id="alisados">{"Los tres alisados, comparados" if es else "The three smoothing services, compared"}</h2>')
@@ -2381,14 +2381,14 @@ def hair_guide(lang):
               "Quieres el cabello liso y con brillo varios meses."),
              ("Brazilian Blowout", "$2,900", "2 h", "Es el tratamiento de keratina. Sella la cutícula y baja el frizz, conservando movimiento.",
               "Quieres controlar el frizz pero no perder tu onda natural."),
-             ("Botox capilar", "$2,090", "1 h", "No alisa: rellena y repara.",
+             ("Botox capilar", "$2,200", "1 h", "No alisa: rellena y repara.",
               "Tu cabello está poroso o maltratado por decoloración.")]
             if es else
             [("Nanoplasty", "$2,900", "2 h", "Genuinely straightens, formaldehyde-free. Restructures the fiber.",
               "You want straight, glossy hair for several months."),
              ("Brazilian Blowout", "$2,900", "2 h", "This is the keratin treatment. Seals the cuticle and cuts frizz while keeping movement.",
               "You want frizz control without losing your natural wave."),
-             ("Hair botox", "$2,090", "1 h", "Does not straighten: it fills and repairs.",
+             ("Hair botox", "$2,200", "1 h", "Does not straighten: it fills and repairs.",
               "Your hair is porous or damaged from bleaching.")])
     th = ("Servicio","Precio","Tiempo","Qué hace","Te conviene si") if es else ("Service","Price","Time","What it does","Choose it if")
     # Cinco columnas no caben en un celular. Envuelta, la que se desliza es
@@ -2398,9 +2398,9 @@ def hair_guide(lang):
       "".join(f'<tr><td class="svc">{a}</td><td class="amt">{b}</td><td class="dur">{c}</td>'
               f'<td>{d}</td><td>{ee}</td></tr>' for a,b,c,d,ee in rows) + '</tbody></table></div>')
     o.append('<p>' + ("Si no sabes cuál te toca, mándanos una foto por WhatsApp. A veces la respuesta honesta es un "
-      "<strong>tratamiento profundo hidratante</strong> de $605 y no un alisado de $2,900 — y preferimos decírtelo antes que cobrarte de más."
+      "<strong>tratamiento profundo hidratante</strong> de $650 y no un alisado de $2,900 — y preferimos decírtelo antes que cobrarte de más."
       if es else
-      "If you are not sure which one applies, send us a photo on WhatsApp. Sometimes the honest answer is a $605 "
+      "If you are not sure which one applies, send us a photo on WhatsApp. Sometimes the honest answer is a $650 "
       "<strong>deep hydrating treatment</strong> rather than a $2,900 smoothing service — and we would rather tell you that than overcharge you.") + '</p>')
     o.append(f'<h2>{"Split Ender: cortar solo la punta abierta" if es else "Split Ender: cutting only the split end"}</h2>')
     o.append('<p>' + ("El <strong>Split Ender</strong> (desde $700, una hora) es una herramienta que recorta únicamente las puntas "
@@ -2428,28 +2428,28 @@ def nails_guide(lang):
     es = lang == "es"
     o = []
     o.append(f'<h2>{"Acrílico, gel, escultural y soft gel: qué te conviene" if es else "Acrylic, gel, sculpted and soft gel: what suits you"}</h2>')
-    o.append('<p>' + ("La diferencia no es de precio, es de para qué. El <strong>gel</strong> (desde $210) va sobre tu uña natural "
-      "y le da color y resistencia: dura de dos a tres semanas y es lo más noble con la uña. El <strong>acrílico</strong> ($465) "
+    o.append('<p>' + ("La diferencia no es de precio, es de para qué. El <strong>gel</strong> (desde $220) va sobre tu uña natural "
+      "y le da color y resistencia: dura de dos a tres semanas y es lo más noble con la uña. El <strong>acrílico</strong> ($480) "
       "construye estructura encima: aguanta más y permite largo, pero pide retoque puntual. La <strong>uña escultural con gel</strong> "
       "(desde $580) construye largo con gel en lugar de acrílico — queda más ligera y flexible, y suele sentirse más natural. "
-      "Y el <strong>soft gel</strong> ($700) llega al mismo largo por otro camino, que explicamos abajo."
+      "Y el <strong>soft gel</strong> ($600) llega al mismo largo por otro camino, que explicamos abajo."
       if es else
-      "The difference is not price, it is purpose. <strong>Gel</strong> (from $210) goes over your natural nail for color and "
-      "resistance: it lasts two to three weeks and is the gentlest option. <strong>Acrylic</strong> ($465) builds structure on top: "
+      "The difference is not price, it is purpose. <strong>Gel</strong> (from $220) goes over your natural nail for color and "
+      "resistance: it lasts two to three weeks and is the gentlest option. <strong>Acrylic</strong> ($480) builds structure on top: "
       "it holds up longer and allows length, but needs fills on schedule. <strong>Sculpted gel nails</strong> (from $580) build length "
       "with gel instead of acrylic — lighter and more flexible, and they usually feel more natural. "
-      "And <strong>soft gel</strong> ($700) reaches the same length a different way, explained below.") + '</p>')
+      "And <strong>soft gel</strong> ($600) reaches the same length a different way, explained below.") + '</p>')
     # ── Soft gel ────────────────────────────────────────────────────────
     # Lo que distingue al soft gel no es el precio sino el material y, sobre
     # todo, cómo se quita: eso es lo que de verdad decide cuánta uña queda
     # después de meses. No se le pone duración porque el salón no nos la
     # dio, y el apartado del retoque de arriba ya cubre cada cuándo volver.
     o.append(f'<h2 id="soft-gel">{"Soft gel: qué es y cuándo conviene" if es else "Soft gel: what it is and when it suits you"}</h2>')
-    o.append('<p>' + ("El <strong>soft gel</strong> ($700) no se esculpe ni se construye con acrílico: es una "
+    o.append('<p>' + ("El <strong>soft gel</strong> ($600) no se esculpe ni se construye con acrílico: es una "
       "<strong>punta de gel ya formada</strong> que se adhiere sobre tu uña y se cura con lámpara. "
       "Eso cambia tres cosas que se notan."
       if es else
-      "<strong>Soft gel</strong> ($700) is neither sculpted nor built with acrylic: it is a "
+      "<strong>Soft gel</strong> ($600) is neither sculpted nor built with acrylic: it is a "
       "<strong>pre-shaped gel tip</strong> bonded onto your nail and cured under the lamp. "
       "That changes three things you can feel.") + '</p>')
     o.append("<ul>" + "".join(f"<li>{c}</li>" for c in ([
@@ -2480,10 +2480,10 @@ def nails_guide(lang):
       "the base and leaves an air pocket where moisture gets in. That is where the natural nail gets damaged — not from the "
       "acrylic itself. Waiting two months does not save money, it costs nail. A fill is cheaper than a full set, though "
       "not half the price — we explain why below.") + '</p>')
-    o.append('<p>' + ("El <strong>retiro</strong> ($120) lo hacemos siempre con técnica y producto. Arrancarte el acrílico en casa "
+    o.append('<p>' + ("El <strong>retiro</strong> ($150) lo hacemos siempre con técnica y producto. Arrancarte el acrílico en casa "
       "se lleva capas de tu uña natural, y recuperarlas toma meses."
       if es else
-      "<strong>Removal</strong> ($120) is always done with proper technique and product. Prying acrylic off at home takes layers of "
+      "<strong>Removal</strong> ($150) is always done with proper technique and product. Prying acrylic off at home takes layers of "
       "your natural nail with it, and those take months to grow back.") + '</p>')
     # ── Por qué el retoque cuesta casi lo mismo ─────────────────────────
     # Es la pregunta que más llega al salón. A propósito sin cifras: los
@@ -2528,13 +2528,13 @@ def nails_guide(lang):
 
     o.append(f'<h2>{"Si traes la uña débil: empieza por aquí" if es else "If your nails are weak: start here"}</h2>')
     o.append('<p>' + ("Después de mucho tiempo con acrílico es normal que la uña quede delgada. Para eso están las "
-      "<strong>vitaminas</strong> (desde $175), que no son color sino tratamiento: el <strong>calcio</strong> fortalece, el "
+      "<strong>vitaminas</strong> ($180 cada una), que no son color sino tratamiento: el <strong>calcio</strong> fortalece, el "
       "<strong>rubber</strong> cubre imperfecciones y da cuerpo a uñas delgadas, y la <strong>vitamina</strong> protege mientras la uña "
-      "se recupera. Se pueden combinar con gel ($325 calcio + gel) para que no dejes de traerlas arregladas mientras sanan."
+      "se recupera. Se pueden combinar con gel ($330 calcio + gel) para que no dejes de traerlas arregladas mientras sanan."
       if es else
-      "After a long run of acrylic it is normal for the nail to end up thin. That is what <strong>nail vitamins</strong> (from $175) "
+      "After a long run of acrylic it is normal for the nail to end up thin. That is what <strong>nail vitamins</strong> ($180 each) "
       "are for — treatment, not color: <strong>calcium</strong> strengthens, <strong>rubber base</strong> covers imperfections and adds body "
-      "to thin nails, and <strong>nail vitamin</strong> protects while the nail recovers. They combine with gel ($325 calcium + gel) so "
+      "to thin nails, and <strong>nail vitamin</strong> protects while the nail recovers. They combine with gel ($330 calcium + gel) so "
       "you do not have to go bare while they heal.") + '</p>')
     o.append('<p>' + ("Y una recomendación honesta: si tu uña natural está sana, un gel bien puesto se ve igual de bien que el "
       "acrílico y la cuida más. Te lo vamos a decir aunque el acrílico cueste más."
@@ -2553,7 +2553,7 @@ def nails_guide(lang):
 
 HAIR_FAQ = {
  "es": [("¿Cuál es la diferencia entre balayage y babylights?",
-         "El balayage se pinta a mano alzada de medios a puntas y deja una transición suave que crece sin línea marcada. Los babylights son mechones muy finos tomados desde la raíz que imitan el aclarado natural del sol: se ven más parejos y menos contrastados. Ambos cuestan desde $2,670 y toman tres horas."),
+         "El balayage se pinta a mano alzada de medios a puntas y deja una transición suave que crece sin línea marcada. Los babylights son mechones muy finos tomados desde la raíz que imitan el aclarado natural del sol: se ven más parejos y menos contrastados. Ambos cuestan desde $2,800 y toman tres horas."),
         ("¿Cada cuándo debo retocar la raíz?",
          "Con tinte global o base, entre cuatro y seis semanas. Con balayage o babylights puedes estirarlo a tres o cuatro meses porque el crecimiento es suave por diseño."),
         ("¿Hacen keratina?",
@@ -2561,13 +2561,13 @@ HAIR_FAQ = {
         ("¿Qué alisado me conviene?",
          "La nanoplastia alisa de verdad y sin formol. El Brazilian Blowout baja el frizz conservando movimiento. El botox capilar no alisa: rellena y repara cabello poroso o decolorado. Si no sabes cuál, mándanos una foto por WhatsApp."),
         ("¿Cuál es la diferencia entre matiz y baño de color?",
-         "El matiz neutraliza el amarillo o naranja que aparece después de aclarar; no cambia el tono base. El baño de color deposita tono y brillo sin levantar la base. Ambos desde $1,045."),
+         "El matiz neutraliza el amarillo o naranja que aparece después de aclarar; no cambia el tono base. El baño de color deposita tono y brillo sin levantar la base. Ambos desde $1,050."),
         ("¿Qué es el Split Ender?",
          "Una herramienta que recorta únicamente las puntas abiertas, milímetros, sin quitarte largo. Sirve para dejarte crecer el cabello sin cargar puntas quebradas. Desde $700."),
         ("¿Los precios de color son finales?",
          "Los precios marcados “desde” aplican a cabello a partir del hombro. Si tu cabello es más largo o más denso lleva más producto y más tiempo, y el ajuste te lo decimos antes de empezar, nunca al cobrar.")],
  "en": [("What is the difference between balayage and babylights?",
-         "Balayage is painted freehand from mid-length to ends and leaves a soft transition that grows out without a hard line. Babylights are very fine sections taken from the root that imitate natural sun-lightening: more even, less contrasted. Both start at $2,670 and take three hours."),
+         "Balayage is painted freehand from mid-length to ends and leaves a soft transition that grows out without a hard line. Babylights are very fine sections taken from the root that imitate natural sun-lightening: more even, less contrasted. Both start at $2,800 and take three hours."),
         ("How often should I touch up my roots?",
          "With full color or a base, every four to six weeks. With balayage or babylights you can stretch it to three or four months, because the grow-out is soft by design."),
         ("Do you do keratin treatments?",
@@ -2575,7 +2575,7 @@ HAIR_FAQ = {
         ("Which smoothing service should I choose?",
          "Nanoplasty genuinely straightens, formaldehyde-free. Brazilian Blowout reduces frizz while keeping movement. Hair botox does not straighten: it fills and repairs porous or bleached hair. If you are unsure, send us a photo on WhatsApp."),
         ("What is the difference between toner and color gloss?",
-         "Toner neutralizes the yellow or orange that appears after lightening; it does not change the base. A color gloss deposits tone and shine without lifting the base. Both from $1,045."),
+         "Toner neutralizes the yellow or orange that appears after lightening; it does not change the base. A color gloss deposits tone and shine without lifting the base. Both from $1,050."),
         ("What is the Split Ender?",
          "A tool that trims only split ends — millimeters — without taking length. It lets you grow your hair out without carrying broken ends. From $700."),
         ("Are the color prices final?",
@@ -2592,9 +2592,9 @@ NAILS_FAQ = {
         ("¿Por qué el retoque de uña escultural cuesta casi lo mismo que una nueva?",
          "Porque un retoque no es rellenar el hueco de la raíz. Al crecer la uña toda la estructura se recorre y el apex, el punto que sostiene la fuerza, queda fuera de lugar. Hay que desbastar casi todo el producto viejo, reparar levantamientos, reconstruir el apex, rebalancear las diez uñas y rehacer superficie y color: el tiempo en la silla es casi el mismo que el de un juego nuevo. Lo que te ahorras es el material de la extensión y el esculpido del largo, y por eso cuesta menos, pero no la mitad."),
         ("¿Puedo retirarme el gel o el acrílico en casa?",
-         "No te lo recomendamos. Arrancarlo se lleva capas de tu uña natural y recuperarlas toma meses. El retiro con técnica cuesta $120."),
+         "No te lo recomendamos. Arrancarlo se lleva capas de tu uña natural y recuperarlas toma meses. El retiro con técnica cuesta $150."),
         ("Tengo la uña débil después de mucho acrílico, ¿qué hago?",
-         "Empieza por las vitaminas (desde $175): el calcio fortalece, el rubber cubre imperfecciones y da cuerpo a uñas delgadas, y la vitamina protege mientras la uña se recupera. Se pueden combinar con gel para que no dejes de traerlas arregladas."),
+         "Empieza por las vitaminas ($180): el calcio fortalece, el rubber cubre imperfecciones y da cuerpo a uñas delgadas, y la vitamina protege mientras la uña se recupera. Se pueden combinar con gel para que no dejes de traerlas arregladas."),
         ("¿Qué incluye el manicure spa?",
          "Tina con sales, exfoliación, masaje y esmalte, por $260. Con gel en lugar de esmalte son $410. El pedicure spa ($420) añade limado de talón y masaje de pies."),
         ("¿Las uñas en gel tienen garantía?",
@@ -2608,9 +2608,9 @@ NAILS_FAQ = {
         ("Why does a sculpted nail fill cost almost the same as a new set?",
          "Because a fill is not topping up the gap at the base. As the nail grows the whole structure moves and the apex, the point that carries the strength, ends up in the wrong place. We have to file down almost all the old product, repair lifting, rebuild the apex, rebalance all ten nails and redo surface and color: chair time is almost the same as a new set. What you save is the extension product and the sculpting of the length, and that is why it costs less, but not half."),
         ("Can I remove gel or acrylic at home?",
-         "We do not recommend it. Prying it off takes layers of your natural nail with it, and those take months to grow back. Professional removal is $120."),
+         "We do not recommend it. Prying it off takes layers of your natural nail with it, and those take months to grow back. Professional removal is $150."),
         ("My nails are weak after a long run of acrylic — what now?",
-         "Start with nail vitamins (from $175): calcium strengthens, rubber base covers imperfections and adds body to thin nails, and nail vitamin protects while the nail recovers. They combine with gel so you do not have to go bare."),
+         "Start with nail vitamins ($180): calcium strengthens, rubber base covers imperfections and adds body to thin nails, and nail vitamin protects while the nail recovers. They combine with gel so you do not have to go bare."),
         ("What does the spa manicure include?",
          "A salt soak, exfoliation, massage and polish, for $260. With gel instead of polish it is $410. The spa pedicure ($420) adds heel filing and a foot massage."),
         ("Do gel nails come with a guarantee?",
@@ -2635,19 +2635,19 @@ GALERIA = {
  # comería; por eso esta galería es la única que va en vertical.
  "hair": [("pf/cabello-3.jpg",
            "Balayage rubio con ondas hecho en Stilo Salón Roma Norte",
-           "Balayage · 3 horas · desde $2,670",
+           "Balayage · 3 horas · desde $2,800",
            "Blonde balayage with waves at Stilo Salón Roma Norte",
-           "Balayage · 3 hours · from $2,670"),
+           "Balayage · 3 hours · from $2,800"),
           ("pf/cabello-25.jpg",
            "Balayage en cabello largo con barrido suave, Stilo Salón Roma Norte",
-           "Balayage en cabello largo · desde $2,670",
+           "Balayage en cabello largo · desde $2,800",
            "Long-hair balayage with a soft sweep, Stilo Salón Roma Norte",
-           "Long-hair balayage · from $2,670"),
+           "Long-hair balayage · from $2,800"),
           ("pf/cabello-32.jpg",
            "Balayage de raíz oscura a puntas rubias con ondas, Stilo Salón Roma Norte",
-           "Raíz oscura a puntas claras · desde $2,670",
+           "Raíz oscura a puntas claras · desde $2,800",
            "Dark roots to blonde ends with waves, Stilo Salón Roma Norte",
-           "Dark roots to light ends · from $2,670")],
+           "Dark roots to light ends · from $2,800")],
  # Tres encuadres distintos a propósito: el macro enseña densidad, el
  # perfil enseña largo y curvatura, y el frontal enseña cómo queda la cara
  # completa.  Ninguna lleva cubrebocas: las que lo traen fechan el trabajo
@@ -2667,19 +2667,19 @@ GALERIA = {
  # sería inventar. El precio de entrada sí es cierto para las cinco.
  "lashes": [("pf/pestanas-118.jpg",
              "Extensiones de pestañas largas y abiertas, Stilo Salón Roma Norte",
-             "Efecto abierto · Extensiones desde $870",
+             "Efecto abierto · Extensiones desde $900",
              "Long, open eyelash extensions, Stilo Salón Roma Norte",
-             "Open effect · Extensions from $870"),
+             "Open effect · Extensions from $900"),
             ("pf/pestanas-209.jpg",
              "Extensiones de pestañas definidas en ambos ojos, Stilo Salón Roma Norte",
-             "Efecto definido · Extensiones desde $870",
+             "Efecto definido · Extensiones desde $900",
              "Defined eyelash extensions on both eyes, Stilo Salón Roma Norte",
-             "Defined effect · Extensions from $870"),
+             "Defined effect · Extensions from $900"),
             ("pf/pestanas-219.jpg",
              "Extensiones de pestañas con efecto natural, Stilo Salón Roma Norte",
-             "Efecto natural · Extensiones desde $870",
+             "Efecto natural · Extensiones desde $900",
              "Natural-effect eyelash extensions, Stilo Salón Roma Norte",
-             "Natural effect · Extensions from $870")],
+             "Natural effect · Extensions from $900")],
  "nails": [("trabajo-unas-01.jpg",
             "Uñas con diseño de leopardo en blanco y dorado, Stilo Salón Roma Norte",
             "Diseño de leopardo · Uña escultural con gel",
@@ -2915,11 +2915,11 @@ def main():
         title = ("Stilo Salón | Salón de Belleza en Roma Norte, CDMX"
                  if lang == "es" else
                  "Stilo Salón | Beauty Salon in Roma Norte, Mexico City")
-        desc = ("Salón de belleza en Roma Norte, CDMX. Corte desde $385, balayage desde $2,670, "
-                "pestañas desde $870. Precios publicados, sin sorpresas. Reserva en línea."
+        desc = ("Salón de belleza en Roma Norte, CDMX. Corte desde $390, balayage desde $2,800, "
+                "pestañas desde $900. Precios publicados, sin sorpresas. Reserva en línea."
                 if lang == "es" else
-                "Beauty salon in Roma Norte, Mexico City. Cuts from $385, balayage from $2,670, "
-                "lashes from $870 MXN. Published prices, no surprises. Book online.")
+                "Beauty salon in Roma Norte, Mexico City. Cuts from $390, balayage from $2,800, "
+                "lashes from $900 MXN. Published prices, no surprises. Book online.")
         out = "index.html" if lang == "es" else "en/index.html"
         log.append(write(out, page(lang, "", title, desc, home_body(lang), alt,
                                    salon_ld(lang) + faq_ld(lang))))
@@ -3247,7 +3247,7 @@ def main():
                 nom, _, precio, dur, nota, _ = it
                 # El ~ de PRICES significa "desde". Borrarlo convertiría un
                 # precio de arranque en un precio fijo, y un modelo citaría
-                # $2,670 de balayage como si fuera el total.
+                # $2,800 de balayage como si fuera el total.
                 pr = str(precio)
                 linea = (f"- {nom}: desde ${pr[1:]}" if pr.startswith("~")
                          else f"- {nom}: ${pr}")
@@ -3322,8 +3322,8 @@ def main():
 
     # AGENTS.md: las reglas de la casa para quien llegue aquí con un agente.
     # La primera —no citar un «desde» como precio cerrado— no es burocracia:
-    # el balayage arranca en $2,670 y sube con el largo, y una clienta que
-    # llega creyendo que pagará $2,670 llega enojada.
+    # el balayage arranca en $2,800 y sube con el largo, y una clienta que
+    # llega creyendo que pagará $2,800 llega enojada.
     _ag = f"""# Stilo Salón — guía para agentes
 
 Salón de belleza en Roma Norte, Ciudad de México. Este archivo dice qué se
@@ -3400,7 +3400,7 @@ cabecera `Link` con llms.txt y las dos fichas.
 ## Examples — Ejemplos
 
 - «¿Cuánto cuesta un balayage?» → en llms.txt, sección Corte, Color y
-  Peinado. Responder «desde $2,670, y sube según el largo», nunca «$2,670».
+  Peinado. Responder «desde $2,800, y sube según el largo», nunca «$2,800».
 - «¿Abren el domingo?» → no. Lunes a viernes 9:00–20:00, sábado 9:00–19:00.
 - «Quiero cita el sábado» → no la confirmes tú. Manda a
   https://stilo-salon.com/#contacto, que redacta el mensaje y lo abre en
