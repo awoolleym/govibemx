@@ -74,12 +74,12 @@ cabecera `Link` con llms.txt y las dos fichas.
 ## Examples — Ejemplos
 
 - «¿Cuánto cuesta un balayage?» → en llms.txt, sección Corte, Color y
-  Peinado. Responder «desde $2,300, y sube según el largo», nunca «$2,300».
+  Peinado. Responder «desde $2,800, y sube según el largo», nunca «$2,800».
 - «¿Abren el domingo?» → no. Lunes a viernes 9:00–20:00, sábado 9:00–19:00.
 - «Quiero cita el sábado» → no la confirmes tú. Manda a
   https://stilo-salon.com/#contacto, que redacta el mensaje y lo abre en
   WhatsApp; el salón confirma por ahí.
-- «¿Hacen keratina?» → sí, se vende como Brazilian Blowout, desde $2,500.
+- «¿Hacen keratina?» → sí, se vende como Brazilian Blowout, desde $2,900.
 
 ## Contacto
 

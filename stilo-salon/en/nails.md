@@ -1,9 +1,9 @@
 ---
 title: "Nails, Manicure & Pedicure in Roma Norte | Stilo Salón"
-description: "Spa manicure from $220, gel from $180, acrylic from $400, sculpted nails from $500 MXN. Mani + pedi gel package $750. Roma Norte, Mexico City."
+description: "Spa manicure from $220, gel from $180, acrylic from $480, sculpted nails from $580 MXN. Mani + pedi gel package $750. Roma Norte, Mexico City."
 url: https://stilo-salon.com/en/nails
-date: 2026-11-29
-last_updated: 2026-11-29
+date: 2026-12-21
+last_updated: 2026-12-21
 lang: en
 ---
 Nails · Roma Norte
@@ -48,24 +48,24 @@ Prices in Mexican pesos (MXN).
 | Gel — Hands · up to 2 solid shades · extra shade $20 | $180 | — |
 | Gel — Feet · up to 2 solid shades · extra shade $20 | $220 | — |
 | Regular Polish · up to 2 solid shades · extra shade $10 | $150 | — |
-| Gel Removal | $100 | — |
+| Gel Removal | $50 | — |
 | Calcium · strengthens the natural nail | $150 | — |
 | Calcium + Gel · up to 2 solid shades | $280 | — |
 | Rubber Base · covers imperfections, adds body to weak nails | $150 | — |
-| Nail Vitamin · protects and strengthens the natural nail | $150 | — |
+| Nail Vitamin · protects and strengthens the natural nail | $180 | — |
 
 ### Acrylic & Sculpted Nails
 
 | Service | Price | Duration |
 | --- | --- | --- |
-| Acrylic over Natural Nail | from $400 | — |
+| Acrylic over Natural Nail | from $480 | — |
 | Acrylic Fill | from $350 | — |
-| Sculpted Gel Nail · up to length #2, up to 2 solid shades | from $500 | — |
+| Sculpted Gel Nail · up to length #2, up to 2 solid shades | from $580 | — |
 | Sculpted Gel Fill · up to length #2, up to 2 solid shades | from $400 | — |
-| Gel Tip Nail · up to length #2, up to 2 solid shades | from $450 | — |
+| Gel Tip Nail · up to length #2, up to 2 solid shades | from $530 | — |
 | Gel Tip Fill · up to length #3, up to 2 solid shades | from $350 | — |
 | Soft Gel Extensions · up to 2 solid shades | $600 | — |
-| Acrylic — Toes | from $380 | — |
+| Acrylic — Toes | from $450 | — |
 | Acrylic Removal | $100 | — |
 | Soft Gel Removal + New Set · with a new application | $100 | — |
 | Soft Gel Removal · without a new application | $150 | — |

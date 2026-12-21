@@ -1,9 +1,9 @@
 ---
 title: "Uñas, Manicure y Pedicure en Roma Norte, CDMX | Stilo Salón"
-description: "Manicure spa desde $220, gel desde $180, acrílico desde $400, esculturales desde $500. Paquete mani + pedi con gel $750. Roma Norte, CDMX."
+description: "Manicure spa desde $220, gel desde $180, acrílico desde $480, esculturales desde $580. Paquete mani + pedi con gel $750. Roma Norte, CDMX."
 url: https://stilo-salon.com/unas
-date: 2026-11-29
-last_updated: 2026-11-29
+date: 2026-12-21
+last_updated: 2026-12-21
 lang: es-MX
 ---
 Uñas · Roma Norte
@@ -48,24 +48,24 @@ Precios en pesos mexicanos (MXN).
 | Gel Manos · hasta 2 tonos lisos · tono adicional $20 | $180 | — |
 | Gel Pies · hasta 2 tonos lisos · tono adicional $20 | $220 | — |
 | Esmalte · hasta 2 tonos lisos · tono adicional $10 | $150 | — |
-| Retiro de Gel | $100 | — |
+| Retiro de Gel | $50 | — |
 | Calcio · fortalece la uña natural | $150 | — |
 | Calcio + Gel · hasta 2 tonos lisos | $280 | — |
 | Rubber · cubre imperfecciones y da volumen a uñas débiles | $150 | — |
-| Vitamina · protege y fortalece la uña natural | $150 | — |
+| Vitamina · protege y fortalece la uña natural | $180 | — |
 
 ### Acrílico y Esculturales
 
 | Servicio | Precio | Duración |
 | --- | --- | --- |
-| Acrílico sobre uña natural | desde $400 | — |
+| Acrílico sobre uña natural | desde $480 | — |
 | Retoque de Acrílico | desde $350 | — |
-| Uña Escultural con Gel · hasta el #2, hasta 2 tonos lisos | desde $500 | — |
+| Uña Escultural con Gel · hasta el #2, hasta 2 tonos lisos | desde $580 | — |
 | Retoque Escultural con Gel · hasta el #2, hasta 2 tonos lisos | desde $400 | — |
-| Uña Tip con Gel · hasta el #2, hasta 2 tonos lisos | desde $450 | — |
+| Uña Tip con Gel · hasta el #2, hasta 2 tonos lisos | desde $530 | — |
 | Retoque de Uña Tip con Gel · hasta el #3, hasta 2 tonos lisos | desde $350 | — |
 | Soft Gel · hasta 2 tonos lisos | $600 | — |
-| Acripie | desde $380 | — |
+| Acripie | desde $450 | — |
 | Retiro de Acrílico | $100 | — |
 | Retiro de Soft Gel + Aplicación Nueva · con nueva aplicación | $100 | — |
 | Retiro de Soft Gel · sin nueva aplicación | $150 | — |

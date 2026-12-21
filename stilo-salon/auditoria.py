@@ -189,6 +189,28 @@ for rel, d in datos.items():
 for req in ("HairSalon", "FAQPage"):
     if not tipos.get(req): mal("global", f"ningún bloque JSON-LD de tipo {req}")
 
+# ── precios: cada cifra escrita en la prosa tiene que existir en la tabla
+# Es el error que más caro sale: la tabla sube de precio y los textos de las
+# guías siguen prometiendo el viejo.  Google indexa los dos y la clienta llega
+# con el número que le convenga.
+NO_SON_SERVICIOS = {
+    "2,000",   # mínimo para 3 meses sin intereses
+    "20", "10",  # costo de un tono adicional sobre gel o esmalte
+}
+bq = pathlib.Path(__file__).resolve().parent / "build.py"
+if bq.exists():
+    fuente = bq.read_text(encoding="utf-8")
+    blq = fuente[fuente.index("PRICES = {"):]
+    blq = blq[:blq.index("\n}\n") + 3]
+    _ns = {}
+    exec(blq, _ns)
+    tarifa = {it[2].lstrip("~") for g in _ns["PRICES"].values() for it in g["items"]}
+    for rel, d in datos.items():
+        texto = d["texto"] + " " + d["desc"] + " " + d["title"]
+        for cifra in set(re.findall(r'\$([0-9]{1,3}(?:,[0-9]{3})*)\b', texto)):
+            if cifra not in tarifa and cifra not in NO_SON_SERVICIOS:
+                mal(rel, f"el texto promete ${cifra} y ese precio no está en la tabla")
+
 print(f"páginas auditadas: {len(datos)}  ({len(es)} ES · {len(en)} EN)")
 print(f"tipos de datos estructurados: {dict(tipos)}")
 print(f"\nFALLOS: {len(fallos)}")

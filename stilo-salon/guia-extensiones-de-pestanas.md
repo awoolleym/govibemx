@@ -2,8 +2,8 @@
 title: "Extensiones de Pestañas y Cejas: la Biblia | Stilo Salón"
 description: "¿Cuánto duran las extensiones de pestañas? ¿Qué técnica te conviene? ¿Cada cuándo retocar? La guía completa de Stilo Salón, Roma Norte, CDMX."
 url: https://stilo-salon.com/guia-extensiones-de-pestanas
-date: 2026-11-29
-last_updated: 2026-11-29
+date: 2026-12-21
+last_updated: 2026-12-21
 lang: es-MX
 ---
 Guía completa · Roma Norte
@@ -18,31 +18,31 @@ Todo lo que nos preguntan en la silla, escrito. Empecemos por lo primero: cuál 
 
 ### Las cinco técnicas
 
-#### Técnica 1x1 o clásica — $750
+#### Técnica 1x1 o clásica — $900
 
 Se coloca una extensión por cada una de tus pestañas naturales. Es set completo, así que lo tupido depende de la cantidad de pestaña que tengas. Es la técnica de entrada y la más natural. Si nunca has usado extensiones, empieza aquí.
 
-Aplicación: 1 hora 30 minutos · Retoque: $450
+Aplicación: 1 hora 30 minutos · Retoque: $550
 
-#### Técnica flat — $800
+#### Técnica flat — $950
 
 Usa una fibra de base plana que abraza tu pestaña natural en lugar de apoyarse en un punto. Pesa menos y se adhiere mejor, por eso funciona bien si tienes la pestaña delgada o quebradiza.
 
-Aplicación: 1 hora 30 minutos · Retoque: $500
+Aplicación: 1 hora 30 minutos · Retoque: $600
 
-#### Técnica YY — $1,000
+#### Técnica YY — $1,200
 
 Fibras entrelazadas en forma de Y: cada extensión cubre el doble sin pesar el doble. Da sensación de mayor densidad sin cargar la pestaña natural. Buen punto medio entre el 1x1 y el volumen.
 
 Aplicación: 1 hora 30 minutos · Retoque: $550
 
-#### Técnica híbrida — $1,100
+#### Técnica híbrida — $1,300
 
 Combina 1x1 y volumen: se coloca una extensión clásica y un grupo de volumen, alternando. Se ven más tupidas aunque no tengas mucha pestaña natural. Es el punto medio, y la que más nos piden.
 
-Aplicación: 2 horas · Retoque: $550
+Aplicación: 2 horas · Retoque: $650
 
-#### Técnica volumen ruso — $1,200
+#### Técnica volumen ruso — $1,400
 
 Se colocan tres extensiones por cada pestaña tuya, en abanico. No la recomendamos si antes no usaste híbridas o clásicas: hay que ir preparando tu pestaña para el peso.
 
@@ -66,7 +66,7 @@ El retoque se cobra a evaluación de la lashista, según tus cuidados, tu crecim
 
 La duración de tus extensiones depende directamente del cuidado que les des. Bien cuidadas y con retoque puntual, duran el tiempo que tú quieras.
 
-## Lifting de pestañas — $450
+## Lifting de pestañas — $530
 
 El lifting eleva tu pestaña natural desde la raíz para dar un efecto natural. No se usa pelo sintético: el proceso va con pigmento y keratina, así que no daña la pestaña. Incluye tinte negro y dura entre mes y medio y dos meses, según la persona y sus cuidados. La aplicación toma una hora y puedes repetirlo cuantas veces quieras.
 
@@ -80,7 +80,7 @@ El lifting eleva tu pestaña natural desde la raíz para dar un efecto natural. 
 
 El diseño de ceja ($450) combina trazado, depilación y planchado, mapeado a tu rostro. El laminado de ceja ($500) sigue el mismo proceso, pero el planchado va hacia arriba, que es lo que da el efecto de ceja más poblada y peinada. Si sólo quieres perfilar y quitar lo que sobra, la ceja con cera ($220) hace eso y nada más.
 
-También hacemos depilación con cera de rostro y axilas, y maquillaje ($950) para eventos. La lista completa está abajo.
+También hacemos depilación con cera de rostro y axilas, y maquillaje ($1,200) para eventos. La lista completa está abajo.
 
 ## Sitemap
 

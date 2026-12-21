@@ -1,9 +1,9 @@
 ---
 title: "Haircuts, Color & Balayage in Roma Norte | Stilo Salón"
-description: "Women's cut from $330, color from $800, balayage from $2,300, nanoplasty from $2,500 MXN. Published prices and durations. Roma Norte, Mexico City."
+description: "Women's cut from $390, color from $950, balayage from $2,800, nanoplasty from $2,900 MXN. Published prices and durations. Roma Norte, Mexico City."
 url: https://stilo-salon.com/en/hair
-date: 2026-11-29
-last_updated: 2026-11-29
+date: 2026-12-21
+last_updated: 2026-12-21
 lang: en
 ---
 Hair & color · Roma Norte
@@ -18,11 +18,11 @@ The cutting and colour stations.
 
 ## Work done here
 
-Balayage · 3 hours · from $2,300
+Balayage · 3 hours · from $2,800
 
-Long-hair balayage · from $2,300
+Long-hair balayage · from $2,800
 
-Dark roots to light ends · from $2,300
+Dark roots to light ends · from $2,800
 
 See the full portfolio →
 
@@ -32,30 +32,30 @@ Prices in Mexican pesos (MXN).
 
 | Service | Price | Duration |
 | --- | --- | --- |
-| Women's Haircut · with blow-dry shaping | $330 | 30 min |
-| Women's Haircut · with wash and style | $420 | 30 min |
-| Men's Haircut | $230 | 30 min |
-| Children's Haircut | $190 | 30 min |
-| Full Color · shoulder length and up | from $800 | 1 h 15 |
-| Root Touch-Up | $900 | 1 h 15 |
-| Toner · shoulder length and up | from $900 | 1 h 15 |
-| Color Gloss · shoulder length and up | from $900 | 1 h 15 |
-| Balayage · shoulder length and up | from $2,300 | 3 h |
-| Babylights · shoulder length and up | from $2,300 | 3 h |
-| Base Color · shoulder length and up | from $1,200 | 2 h |
-| Split Ender · removes split ends | from $600 | 1 h |
-| Updo | from $600 | 30 min |
-| Blow-Dry Styling · shoulder length and up | from $280 | 1 h |
-| Express Straightening · shoulder length and up | from $280 | 1 h |
+| Women's Haircut · with blow-dry shaping | $390 | 30 min |
+| Women's Haircut · with wash and style | $490 | 30 min |
+| Men's Haircut | $290 | 30 min |
+| Children's Haircut | $230 | 30 min |
+| Full Color · shoulder length and up | from $950 | 1 h 15 |
+| Root Touch-Up | $1,050 | 1 h 15 |
+| Toner · shoulder length and up | from $1,050 | 1 h 15 |
+| Color Gloss · shoulder length and up | from $1,050 | 1 h 15 |
+| Balayage · shoulder length and up | from $2,800 | 3 h |
+| Babylights · shoulder length and up | from $2,800 | 3 h |
+| Base Color · shoulder length and up | from $1,500 | 2 h |
+| Split Ender · removes split ends | $700 | 1 h |
+| Updo | from $700 | 30 min |
+| Blow-Dry Styling · shoulder length and up | from $350 | 1 h |
+| Express Straightening · shoulder length and up | from $350 | 1 h |
 
 ### Treatments & Smoothing
 
 | Service | Price | Duration |
 | --- | --- | --- |
-| Nanoplasty · formaldehyde-free smoothing | from $2,500 | 2 h |
-| Brazilian Blowout · the keratin treatment · shoulder length and up | from $2,500 | 2 h |
-| Hair Botox · shoulder length and up | from $1,800 | 1 h |
-| Deep Hydrating Treatment · shoulder length and up | from $520 | 1 h |
+| Nanoplasty · formaldehyde-free smoothing | from $2,900 | 2 h |
+| Brazilian Blowout · the keratin treatment · shoulder length and up | from $2,900 | 2 h |
+| Hair Botox · shoulder length and up | from $2,200 | 1 h |
+| Deep Hydrating Treatment · shoulder length and up | $800 | 1 h |
 | Alfaparf Hydrating Ampoule | $220 | — |
 
 ## Sitemap

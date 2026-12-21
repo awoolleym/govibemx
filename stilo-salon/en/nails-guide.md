@@ -2,8 +2,8 @@
 title: "Acrylic, Gel or Sculpted: the Nail Guide | Stilo Salón"
 description: "What suits you between acrylic, gel and sculpted nails, how often to fill without damaging the natural nail, and what to do if your nails are weak."
 url: https://stilo-salon.com/en/nails-guide
-date: 2026-11-29
-last_updated: 2026-11-29
+date: 2026-12-21
+last_updated: 2026-12-21
 lang: en
 ---
 Complete guide · Roma Norte
@@ -14,7 +14,7 @@ Which technique suits you, why fills on schedule protect your natural nail, and 
 
 ## Acrylic, gel, sculpted and soft gel: what suits you
 
-The difference is not price, it is purpose. Gel (from $180) goes over your natural nail for color and resistance: it lasts two to three weeks and is the gentlest option. Acrylic ($400) builds structure on top: it holds up longer and allows length, but needs fills on schedule. Sculpted gel nails (from $500) build length with gel instead of acrylic — lighter and more flexible, and they usually feel more natural. And soft gel ($600) reaches the same length a different way, explained below.
+The difference is not price, it is purpose. Gel (from $180) goes over your natural nail for color and resistance: it lasts two to three weeks and is the gentlest option. Acrylic ($480) builds structure on top: it holds up longer and allows length, but needs fills on schedule. Sculpted gel nails (from $580) build length with gel instead of acrylic — lighter and more flexible, and they usually feel more natural. And soft gel ($600) reaches the same length a different way, explained below.
 
 ## Soft gel: what it is and when it suits you
 
@@ -44,7 +44,7 @@ When is it better to start fresh instead of filling? Once you have several fills
 
 ## If your nails are weak: start here
 
-After a long run of acrylic it is normal for the nail to end up thin. That is what nail vitamins ($150 each) are for — treatment, not color: calcium strengthens, rubber base covers imperfections and adds body to thin nails, and nail vitamin protects while the nail recovers. They combine with gel ($280 calcium + gel) so you do not have to go bare while they heal.
+After a long run of acrylic it is normal for the nail to end up thin. That is what nail vitamins (from $150) are for — treatment, not color: calcium strengthens, rubber base covers imperfections and adds body to thin nails, and nail vitamin protects while the nail recovers. They combine with gel ($280 calcium + gel) so you do not have to go bare while they heal.
 
 And an honest recommendation: if your natural nail is healthy, a well-applied gel looks just as good as acrylic and treats it better. We will tell you so, even though acrylic costs more.
 

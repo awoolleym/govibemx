@@ -2,8 +2,8 @@
 title: "Portfolio | Stilo Salón Roma Norte, Mexico City"
 description: "Real work from Stilo Salón in Roma Norte: balayage, blondes, smoothing, gel nails and lash extensions, every photo with its published price."
 url: https://stilo-salon.com/en/portfolio
-date: 2026-11-29
-last_updated: 2026-11-29
+date: 2026-12-21
+last_updated: 2026-12-21
 lang: en
 ---
 Our work
@@ -12,121 +12,119 @@ Our work
 
 Everything here came out of this chair, at Guadalajara 70-B. No stock photos, no bought images: real clients, with the published price of each service.
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Balayage from $2,300
+Balayage from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Blondes & babylights from $2,300
+Blondes & babylights from $2,800
 
-Color & smoothing from $800
+Color & smoothing from $950
 
-Color & smoothing from $800
+Color & smoothing from $950
 
-Color & smoothing from $800
+Color & smoothing from $950
 
-Color & smoothing from $800
+Color & smoothing from $950
 
-Color & smoothing from $800
+Color & smoothing from $950
 
-Color & smoothing from $800
+Color & smoothing from $950
 
-Color & smoothing from $800
-
-Fantasy color quoted in the salon
+Color & smoothing from $950
 
 Fantasy color quoted in the salon
 
@@ -140,6 +138,8 @@ Fantasy color quoted in the salon
 
 Fantasy color quoted in the salon
 
+Fantasy color quoted in the salon
+
 Nail art from $250
 
 Nail art from $250
@@ -212,61 +212,61 @@ Single-shade nails from $250
 
 Single-shade nails from $250
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
-Lash extensions from $750
+Lash extensions from $900
 
 No photos in this category yet.
 

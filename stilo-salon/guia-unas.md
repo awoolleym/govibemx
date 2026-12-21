@@ -2,8 +2,8 @@
 title: "Acrílico, Gel o Escultural: la Guía de Uñas | Stilo Salón"
 description: "Qué conviene entre acrílico, gel y escultural, cada cuándo retocar sin dañar la uña natural, y qué hacer si traes la uña débil. Roma Norte, CDMX."
 url: https://stilo-salon.com/guia-unas
-date: 2026-11-29
-last_updated: 2026-11-29
+date: 2026-12-21
+last_updated: 2026-12-21
 lang: es-MX
 ---
 Guía completa · Roma Norte
@@ -14,7 +14,7 @@ Qué técnica te conviene, por qué el retoque a tiempo protege tu uña natural,
 
 ## Acrílico, gel, escultural y soft gel: qué te conviene
 
-La diferencia no es de precio, es de para qué. El gel (desde $180) va sobre tu uña natural y le da color y resistencia: dura de dos a tres semanas y es lo más noble con la uña. El acrílico ($400) construye estructura encima: aguanta más y permite largo, pero pide retoque puntual. La uña escultural con gel (desde $500) construye largo con gel en lugar de acrílico — queda más ligera y flexible, y suele sentirse más natural. Y el soft gel ($600) llega al mismo largo por otro camino, que explicamos abajo.
+La diferencia no es de precio, es de para qué. El gel (desde $180) va sobre tu uña natural y le da color y resistencia: dura de dos a tres semanas y es lo más noble con la uña. El acrílico ($480) construye estructura encima: aguanta más y permite largo, pero pide retoque puntual. La uña escultural con gel (desde $580) construye largo con gel en lugar de acrílico — queda más ligera y flexible, y suele sentirse más natural. Y el soft gel ($600) llega al mismo largo por otro camino, que explicamos abajo.
 
 ## Soft gel: qué es y cuándo conviene
 
@@ -44,7 +44,7 @@ Lo que sí te ahorras es el material de la extensión y el esculpido del largo, 
 
 ## Si traes la uña débil: empieza por aquí
 
-Después de mucho tiempo con acrílico es normal que la uña quede delgada. Para eso están las vitaminas ($150 cada una), que no son color sino tratamiento: el calcio fortalece, el rubber cubre imperfecciones y da cuerpo a uñas delgadas, y la vitamina protege mientras la uña se recupera. Se pueden combinar con gel ($280 calcio + gel) para que no dejes de traerlas arregladas mientras sanan.
+Después de mucho tiempo con acrílico es normal que la uña quede delgada. Para eso están las vitaminas (desde $150), que no son color sino tratamiento: el calcio fortalece, el rubber cubre imperfecciones y da cuerpo a uñas delgadas, y la vitamina protege mientras la uña se recupera. Se pueden combinar con gel ($280 calcio + gel) para que no dejes de traerlas arregladas mientras sanan.
 
 Y una recomendación honesta: si tu uña natural está sana, un gel bien puesto se ve igual de bien que el acrílico y la cuida más. Te lo vamos a decir aunque el acrílico cueste más.
 

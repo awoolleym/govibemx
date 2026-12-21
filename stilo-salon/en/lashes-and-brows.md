@@ -1,9 +1,9 @@
 ---
 title: "Eyelash Extensions & Brows in Roma Norte | Stilo Salón"
-description: "Eyelash extensions from $750 MXN: classic 1x1, flat, YY, hybrid and Russian volume. Lash lift $450, brow lamination $500. Roma Norte, Mexico City."
+description: "Eyelash extensions from $900 MXN: classic 1x1, flat, YY, hybrid and Russian volume. Lash lift $530, brow lamination $500. Roma Norte, Mexico City."
 url: https://stilo-salon.com/en/lashes-and-brows
-date: 2026-11-29
-last_updated: 2026-11-29
+date: 2026-12-21
+last_updated: 2026-12-21
 lang: en
 ---
 Lashes & brows · Roma Norte
@@ -18,11 +18,11 @@ The lash room, separate from the cutting floor.
 
 ## Work done here
 
-Open effect · Extensions from $750
+Open effect · Extensions from $900
 
-Defined effect · Extensions from $750
+Defined effect · Extensions from $900
 
-Natural effect · Extensions from $750
+Natural effect · Extensions from $900
 
 See the full portfolio →
 
@@ -32,19 +32,19 @@ Prices in Mexican pesos (MXN).
 
 | Service | Price | Duration |
 | --- | --- | --- |
-| Classic 1x1 Set · classic technique, one extension per lash | $750 | 1 h 30 |
-| Flat Set · lighter, larger bonding surface | $800 | 1 h 30 |
-| YY Set · denser look | $1,000 | 1 h 30 |
-| Hybrid Set · mix of classic and volume | $1,100 | 2 h |
-| Russian Volume Set · maximum density | $1,200 | 2 h |
-| Classic 1x1 Fill · at least 50% retention, within 21 days | $450 | — |
-| Flat Fill · at least 50% retention, within 21 days | $500 | — |
+| Classic 1x1 Set · classic technique, one extension per lash | $900 | 1 h 30 |
+| Flat Set · lighter, larger bonding surface | $950 | 1 h 30 |
+| YY Set · denser look | $1,200 | 1 h 30 |
+| Hybrid Set · mix of classic and volume | $1,300 | 2 h |
+| Russian Volume Set · maximum density | $1,400 | 2 h |
+| Classic 1x1 Fill · at least 50% retention, within 21 days | $550 | — |
+| Flat Fill · at least 50% retention, within 21 days | $600 | — |
 | YY Fill · at least 50% retention, within 21 days | $550 | — |
-| Hybrid Fill · 50%–30% retention, within 21 days | $550 | — |
+| Hybrid Fill · 50%–30% retention, within 21 days | $650 | — |
 | Russian Volume Fill · at least 50% retention, within 21 days | $650 | — |
 | Fill on Outside Work · depending on the technique applied elsewhere | from $500 | — |
-| Lash Lift · includes tint and keratin | $450 | — |
-| Lash Removal · without a new application | $200 | — |
+| Lash Lift · includes tint and keratin | $530 | — |
+| Lash Removal · without a new application | $250 | — |
 | Removal + New Set · removal past 21 days, when a new set is applied | $150 | — |
 
 ### Brows
@@ -62,11 +62,11 @@ Prices in Mexican pesos (MXN).
 | Full Face | $480 | — |
 | Underarms | $280 | — |
 | Upper Lip | $180 | — |
-| Peach Fuzz | $180 | — |
+| Peach Fuzz | $220 | — |
 | Chin | $150 | — |
 | Sideburns | $120 | — |
 | Nose | $120 | — |
-| Makeup Application | $950 | — |
+| Makeup Application | $1,200 | — |
 
 ## Sitemap
 
