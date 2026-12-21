@@ -212,67 +212,69 @@ Uñas de un tono desde $250
 
 Uñas de un tono desde $250
 
-Extensiones de pestañas desde $900
+Volumen ruso $1,400
 
-Extensiones de pestañas desde $900
+Volumen ruso $1,400
 
-Extensiones de pestañas desde $900
+Extensiones híbridas $1,300
 
-Extensiones de pestañas desde $900
+Extensiones híbridas $1,300
 
-Extensiones de pestañas desde $900
+Extensiones 1x1 $900
 
-Extensiones de pestañas desde $900
+Extensiones híbridas $1,300
 
-Extensiones de pestañas desde $900
+Extensiones 1x1 $900
 
-Extensiones de pestañas desde $900
+Volumen ruso $1,400
 
-Extensiones de pestañas desde $900
+Volumen ruso $1,400
 
-Extensiones de pestañas desde $900
+Extensiones híbridas $1,300
 
-Extensiones de pestañas desde $900
+Extensiones 1x1 $900
 
-Extensiones de pestañas desde $900
+Extensiones 1x1 $900
 
-Extensiones de pestañas desde $900
+Extensiones híbridas $1,300
 
-Extensiones de pestañas desde $900
+Volumen ruso $1,400
 
-Extensiones de pestañas desde $900
+Extensiones 1x1 $900
 
-Extensiones de pestañas desde $900
+Extensiones 1x1 $900
 
-Extensiones de pestañas desde $900
+Extensiones 1x1 $900
 
-Extensiones de pestañas desde $900
+Extensiones 1x1 $900
 
-Extensiones de pestañas desde $900
+Extensiones híbridas $1,300
 
-Extensiones de pestañas desde $900
+Extensiones híbridas $1,300
 
-Extensiones de pestañas desde $900
+Extensiones híbridas $1,300
 
-Extensiones de pestañas desde $900
+Volumen ruso $1,400
 
-Extensiones de pestañas desde $900
+Extensiones híbridas $1,300
 
-Extensiones de pestañas desde $900
+Extensiones híbridas $1,300
 
-Extensiones de pestañas desde $900
+Extensiones 1x1 $900
 
-Extensiones de pestañas desde $900
+Extensiones híbridas $1,300
 
-Extensiones de pestañas desde $900
+Extensiones híbridas $1,300
 
-Extensiones de pestañas desde $900
+Volumen ruso $1,400
 
 Todavía no hay fotos en esta categoría.
 
 ## Qué estás viendo
 
 64 trabajos de cabello, 36 de uñas y 28 de pestañas, separados con los filtros de arriba. Cada foto lleva la técnica con la que se hizo y el precio desde el que arranca ese servicio.
+
+Las pestañas están divididas por las tres técnicas que manejamos, que es lo que de verdad cambia el resultado: 9 juegos de «1x1 o clásicas», una extensión por cada pestaña tuya, el efecto más natural; 12 de «híbridas», que alternan clásico y abanicos de volumen y se ven más tupidas aunque no tengas mucha pestaña natural; y 7 de «volumen ruso», tres extensiones en abanico por pestaña, la densidad máxima. Lo tupido de un juego depende también de cuánta pestaña natural traigas, así que el mismo servicio no se ve igual en todos los ojos.
 
 Un aviso honesto sobre el color: el resultado depende de con qué cabello llegas. Un balayage sobre cabello virgen y uno sobre cabello con tinte viejo no terminan en el mismo tono, aunque se haga exactamente el mismo trabajo. Por eso los precios de color dicen «desde», y por eso conviene lo de abajo.
 

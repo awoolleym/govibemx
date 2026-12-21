@@ -701,7 +701,7 @@ def page(lang, slug, title, desc, body, alt_href, extra_ld=""):
         // entrarían en opacidad 0 y se quedarían invisibles.
         if (ok) {{ f.classList.add('seen'); n++; }}
       }}
-      // Cada categoría tiene su propio juego de chips; Pestañas no tiene.
+      // Cada categoría tiene su propio juego de chips.
       for (var c = 0; c < cajasF.length; c++) {{
         cajasF[c].hidden = (cajasF[c].getAttribute('data-cat') !== cat);
       }}
@@ -764,7 +764,16 @@ def page(lang, slug, title, desc, body, alt_href, extra_ld=""):
       var h = (location.hash || '').replace('#', '');
       if (!h) return;
       var tb = pf.querySelector('.pf-tab[data-cat="' + h + '"]');
-      if (tb) {{ tb.click(); return; }}
+      if (tb) {{
+        // Si ya estaba en esa categoría, el click se sale solo y el filtro
+        // de técnica se queda puesto: llegar a #pestanas desde #1x1 dejaba
+        // nueve fotos de veintiocho.  Hay que apagar el filtro a mano.
+        if (tb.classList.contains('activo')) {{
+          var td = chipTodo(h);
+          if (td && !td.classList.contains('activo')) td.click();
+        }} else {{ tb.click(); }}
+        return;
+      }}
       var ch = pf.querySelector('.pf-f[data-tec="' + h + '"]');
       if (ch) {{
         // Cada técnica vive dentro de una categoría: hay que activar la suya
@@ -1254,6 +1263,20 @@ def marcas(lang):
 # nombran el color que se hizo.  "Cafés" nombra lo mismo que los otros.
 PF_TEC = ["balayage", "rubios", "cafes", "fantasia"]
 
+# Las pestañas sí se dividen por técnica, y la división es la del salón:
+# 1x1, híbridas y volumen ruso.  No la de un catálogo general.
+
+def _pf_precio(grupo, nombre, lang):
+    """El precio de la etiqueta sale de PRICES, nunca escrito a mano.
+    El portafolio y la carta no pueden decir cosas distintas del mismo
+    servicio: es lo que pasó con los 146 precios de la prosa."""
+    for it in PRICES[grupo]["items"]:
+        if it[0] == nombre:
+            desde, monto = money(it[2])
+            if not desde: return monto
+            return f"desde {monto}" if lang == "es" else f"from {monto}"
+    raise SystemExit(f'_pf_precio: no existe "{nombre}" en "{grupo}"')
+
 PF_ETI = {
  "es": {"balayage": ("Balayage", "desde $2,800"),
         "rubios":   ("Rubios y babylights", "desde $2,800"),
@@ -1262,7 +1285,10 @@ PF_ETI = {
         "diseno":   ("Uñas con diseño", "desde $250"),
         "tono":     ("Uñas de un tono", "desde $250"),
         "unas":     ("Uñas en gel", "desde $250"),
-        "pestanas": ("Extensiones de pestañas", "desde $900")},
+        "1x1":      ("Extensiones 1x1", _pf_precio("pestanas", "Extensiones 1x1", "es")),
+        "hibrido":  ("Extensiones híbridas", _pf_precio("pestanas", "Extensiones Híbridas", "es")),
+        "ruso":     ("Volumen ruso", _pf_precio("pestanas", "Extensiones Volumen Ruso", "es")),
+        "pestanas": ("Extensiones de pestañas", _pf_precio("pestanas", "Extensiones 1x1", "es"))},
  "en": {"balayage": ("Balayage", "from $2,800"),
         "rubios":   ("Blondes & babylights", "from $2,800"),
         "cafes":    ("Color & smoothing", "from $950"),
@@ -1270,7 +1296,10 @@ PF_ETI = {
         "diseno":   ("Nail art", "from $250"),
         "tono":     ("Single-shade nails", "from $250"),
         "unas":     ("Gel nails", "from $250"),
-        "pestanas": ("Lash extensions", "from $900")},
+        "1x1":      ("Classic 1x1 set", _pf_precio("pestanas", "Extensiones 1x1", "en")),
+        "hibrido":  ("Hybrid set", _pf_precio("pestanas", "Extensiones Híbridas", "en")),
+        "ruso":     ("Russian volume set", _pf_precio("pestanas", "Extensiones Volumen Ruso", "en")),
+        "pestanas": ("Lash extensions", _pf_precio("pestanas", "Extensiones 1x1", "en"))},
 }
 
 PF_CAT = {
@@ -1278,16 +1307,27 @@ PF_CAT = {
  "en": [("cabello", "Hair"), ("unas", "Nails"), ("pestanas", "Lashes")],
 }
 
-# Un juego de filtros por categoría.  Pestañas no lleva: clásicas, híbridas
-# y volumen ruso no se distinguen con seguridad en una foto, y prefiero no
-# etiquetar mal un servicio que cuesta $900 a $1,400.
+# Un juego de filtros por categoría.
+#
+# Las pestañas están clasificadas a ojo, igual que el cabello, mirando la
+# densidad, la separación entre pestaña y pestaña, y si el remate es un
+# abanico o una sola fibra: separadas y con la pestaña natural a la vista
+# es 1x1; tupido y parejo sin huecos es volumen ruso; y lo texturizado,
+# con picos, es híbrido.  La foto no distingue las tres con la misma
+# certeza que el color del cabello, así que estas etiquetas son de quien
+# mira, no del expediente: cambiar una es cambiar su renglón en
+# PORTAFOLIO y volver a construir.
 PF_FILTRO = {
  "es": {"cabello": [("", "Todo"), ("balayage", "Balayage"), ("rubios", "Rubios"),
                     ("cafes", "Cafés y alisados"), ("fantasia", "Color fantasía")],
-        "unas":    [("", "Todo"), ("diseno", "Con diseño"), ("tono", "De un tono")]},
+        "unas":    [("", "Todo"), ("diseno", "Con diseño"), ("tono", "De un tono")],
+        "pestanas":[("", "Todo"), ("1x1", "1x1 clásicas"), ("hibrido", "Híbridas"),
+                    ("ruso", "Volumen ruso")]},
  "en": {"cabello": [("", "All"), ("balayage", "Balayage"), ("rubios", "Blondes"),
                     ("cafes", "Brunettes & smoothing"), ("fantasia", "Fantasy color")],
-        "unas":    [("", "All"), ("diseno", "Nail art"), ("tono", "Single shade")]},
+        "unas":    [("", "All"), ("diseno", "Nail art"), ("tono", "Single shade")],
+        "pestanas":[("", "All"), ("1x1", "Classic 1x1"), ("hibrido", "Hybrid"),
+                    ("ruso", "Russian volume")]},
 }
 
 PORTAFOLIO = [
@@ -1391,39 +1431,50 @@ PORTAFOLIO = [
   ("unas-198", "unas", "tono"),
   ("unas-210", "unas", "tono"),
   ("unas-217", "unas", "tono"),
-  ("pestanas-98", "pestanas", ""),
-  ("pestanas-110", "pestanas", ""),
-  ("pestanas-112", "pestanas", ""),
-  ("pestanas-113", "pestanas", ""),
-  ("pestanas-114", "pestanas", ""),
-  ("pestanas-118", "pestanas", ""),
-  ("pestanas-119", "pestanas", ""),
-  ("pestanas-123", "pestanas", ""),
-  ("pestanas-129", "pestanas", ""),
-  ("pestanas-132", "pestanas", ""),
-  ("pestanas-133", "pestanas", ""),
-  ("pestanas-159", "pestanas", ""),
-  ("pestanas-163", "pestanas", ""),
-  ("pestanas-164", "pestanas", ""),
-  ("pestanas-169", "pestanas", ""),
-  ("pestanas-175", "pestanas", ""),
-  ("pestanas-178", "pestanas", ""),
-  ("pestanas-183", "pestanas", ""),
-  ("pestanas-184", "pestanas", ""),
-  ("pestanas-189", "pestanas", ""),
-  ("pestanas-194", "pestanas", ""),
-  ("pestanas-195", "pestanas", ""),
-  ("pestanas-196", "pestanas", ""),
-  ("pestanas-205", "pestanas", ""),
-  ("pestanas-209", "pestanas", ""),
-  ("pestanas-213", "pestanas", ""),
-  ("pestanas-216", "pestanas", ""),
-  ("pestanas-219", "pestanas", "")]
+  ("pestanas-98", "pestanas", "ruso"),
+  ("pestanas-110", "pestanas", "ruso"),
+  ("pestanas-112", "pestanas", "hibrido"),
+  ("pestanas-113", "pestanas", "hibrido"),
+  ("pestanas-114", "pestanas", "1x1"),
+  ("pestanas-118", "pestanas", "hibrido"),
+  ("pestanas-119", "pestanas", "1x1"),
+  ("pestanas-123", "pestanas", "ruso"),
+  ("pestanas-129", "pestanas", "ruso"),
+  ("pestanas-132", "pestanas", "hibrido"),
+  ("pestanas-133", "pestanas", "1x1"),
+  ("pestanas-159", "pestanas", "1x1"),
+  ("pestanas-163", "pestanas", "hibrido"),
+  ("pestanas-164", "pestanas", "ruso"),
+  ("pestanas-169", "pestanas", "1x1"),
+  ("pestanas-175", "pestanas", "1x1"),
+  ("pestanas-178", "pestanas", "1x1"),
+  ("pestanas-183", "pestanas", "1x1"),
+  ("pestanas-184", "pestanas", "hibrido"),
+  ("pestanas-189", "pestanas", "hibrido"),
+  ("pestanas-194", "pestanas", "hibrido"),
+  ("pestanas-195", "pestanas", "ruso"),
+  ("pestanas-196", "pestanas", "hibrido"),
+  ("pestanas-205", "pestanas", "hibrido"),
+  ("pestanas-209", "pestanas", "1x1"),
+  ("pestanas-213", "pestanas", "hibrido"),
+  ("pestanas-216", "pestanas", "hibrido"),
+  ("pestanas-219", "pestanas", "ruso")]
+
+# El participio concuerda con la etiqueta, y no hay regla que lo saque de
+# la cadena: "Rubios y babylights" termina en s y es masculino plural,
+# "Uñas con diseño" termina en o y es femenino plural.  Intenté deducirlo
+# de la última letra y salió "Uñas con diseño hecho".  Va escrito.
+PF_PART = {"balayage": "hecho", "rubios": "hechos", "cafes": "hecho",
+           "fantasia": "hecho", "diseno": "hechas", "tono": "hechas",
+           "unas": "hechas", "1x1": "hechas", "hibrido": "hechas",
+           "ruso": "hecho", "pestanas": "hechas"}
 
 def _pf_alt(lang, cat, tec):
-    t = PF_ETI[lang][tec or cat][0]
-    return (f"{t} hecho en Stilo Salón, Roma Norte, CDMX" if lang == "es"
-            else f"{t} done at Stilo Salón, Roma Norte, Mexico City")
+    clave = tec or cat
+    t = PF_ETI[lang][clave][0]
+    if lang != "es":
+        return f"{t} done at Stilo Salón, Roma Norte, Mexico City"
+    return f"{t} {PF_PART[clave]} en Stilo Salón, Roma Norte, CDMX"
 
 def portafolio_html(lang):
     cuentas = {}
@@ -1498,12 +1549,23 @@ def portafolio_body(lang):
     n_cab = sum(1 for x in PORTAFOLIO if x[1] == "cabello")
     n_una = sum(1 for x in PORTAFOLIO if x[1] == "unas")
     n_pes = sum(1 for x in PORTAFOLIO if x[1] == "pestanas")
+    n_1x1 = sum(1 for x in PORTAFOLIO if x[2] == "1x1")
+    n_hib = sum(1 for x in PORTAFOLIO if x[2] == "hibrido")
+    n_rus = sum(1 for x in PORTAFOLIO if x[2] == "ruso")
     if lang == "es":
         extra = [
           ("Qué estás viendo", [
             f"{n_cab} trabajos de cabello, {n_una} de uñas y {n_pes} de pestañas, separados con los "
             "filtros de arriba. Cada foto lleva la técnica con la que se hizo y el precio desde el "
             "que arranca ese servicio.",
+            f"Las pestañas están divididas por las tres técnicas que manejamos, que es lo que de "
+            f"verdad cambia el resultado: {n_1x1} juegos de "
+            "«1x1 o clásicas», una extensión por cada pestaña tuya, el efecto más "
+            f"natural; {n_hib} de «híbridas», que alternan clásico y abanicos de "
+            "volumen y se ven más tupidas aunque no tengas mucha pestaña natural; y "
+            f"{n_rus} de «volumen ruso», tres extensiones en abanico por pestaña, "
+            "la densidad máxima. Lo tupido de un juego depende también de cuánta pestaña natural "
+            "traigas, así que el mismo servicio no se ve igual en todos los ojos.",
             "Un aviso honesto sobre el color: el resultado depende de con qué cabello llegas. Un "
             "balayage sobre cabello virgen y uno sobre cabello con tinte viejo no terminan en el "
             "mismo tono, aunque se haga exactamente el mismo trabajo. Por eso los precios de color "
@@ -1519,6 +1581,13 @@ def portafolio_body(lang):
           ("What you are looking at", [
             f"{n_cab} hair jobs, {n_una} nail sets and {n_pes} lash sets, split by the filters above. "
             "Every photo carries the technique it was done with and the price that service starts at.",
+            f"The lash sets are split by the three techniques we work, which is what actually changes "
+            f"the result: {n_1x1} classic 1x1 sets, one extension per natural lash, "
+            f"the most natural effect; {n_hib} hybrid sets, alternating classic "
+            "extensions and volume fans, which look fuller even without much natural lash; and "
+            f"{n_rus} Russian volume sets, three extensions in a fan on each lash, "
+            "maximum density. How dense a set looks also depends on how much natural lash you have, "
+            "so the same service does not look the same on every eye.",
             "An honest note about colour: the result depends on the hair you walk in with. A balayage "
             "on virgin hair and one on hair with old dye do not land on the same tone, even with "
             "exactly the same work. That is why colour prices say \u201cfrom\u201d, and why the next "

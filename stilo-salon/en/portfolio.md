@@ -212,67 +212,69 @@ Single-shade nails from $250
 
 Single-shade nails from $250
 
-Lash extensions from $900
+Russian volume set $1,400
 
-Lash extensions from $900
+Russian volume set $1,400
 
-Lash extensions from $900
+Hybrid set $1,300
 
-Lash extensions from $900
+Hybrid set $1,300
 
-Lash extensions from $900
+Classic 1x1 set $900
 
-Lash extensions from $900
+Hybrid set $1,300
 
-Lash extensions from $900
+Classic 1x1 set $900
 
-Lash extensions from $900
+Russian volume set $1,400
 
-Lash extensions from $900
+Russian volume set $1,400
 
-Lash extensions from $900
+Hybrid set $1,300
 
-Lash extensions from $900
+Classic 1x1 set $900
 
-Lash extensions from $900
+Classic 1x1 set $900
 
-Lash extensions from $900
+Hybrid set $1,300
 
-Lash extensions from $900
+Russian volume set $1,400
 
-Lash extensions from $900
+Classic 1x1 set $900
 
-Lash extensions from $900
+Classic 1x1 set $900
 
-Lash extensions from $900
+Classic 1x1 set $900
 
-Lash extensions from $900
+Classic 1x1 set $900
 
-Lash extensions from $900
+Hybrid set $1,300
 
-Lash extensions from $900
+Hybrid set $1,300
 
-Lash extensions from $900
+Hybrid set $1,300
 
-Lash extensions from $900
+Russian volume set $1,400
 
-Lash extensions from $900
+Hybrid set $1,300
 
-Lash extensions from $900
+Hybrid set $1,300
 
-Lash extensions from $900
+Classic 1x1 set $900
 
-Lash extensions from $900
+Hybrid set $1,300
 
-Lash extensions from $900
+Hybrid set $1,300
 
-Lash extensions from $900
+Russian volume set $1,400
 
 No photos in this category yet.
 
 ## What you are looking at
 
 64 hair jobs, 36 nail sets and 28 lash sets, split by the filters above. Every photo carries the technique it was done with and the price that service starts at.
+
+The lash sets are split by the three techniques we work, which is what actually changes the result: 9 classic 1x1 sets, one extension per natural lash, the most natural effect; 12 hybrid sets, alternating classic extensions and volume fans, which look fuller even without much natural lash; and 7 Russian volume sets, three extensions in a fan on each lash, maximum density. How dense a set looks also depends on how much natural lash you have, so the same service does not look the same on every eye.
 
 An honest note about colour: the result depends on the hair you walk in with. A balayage on virgin hair and one on hair with old dye do not land on the same tone, even with exactly the same work. That is why colour prices say “from”, and why the next part is worth reading.
 

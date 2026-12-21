@@ -179,7 +179,7 @@
         // entrarían en opacidad 0 y se quedarían invisibles.
         if (ok) { f.classList.add('seen'); n++; }
       }
-      // Cada categoría tiene su propio juego de chips; Pestañas no tiene.
+      // Cada categoría tiene su propio juego de chips.
       for (var c = 0; c < cajasF.length; c++) {
         cajasF[c].hidden = (cajasF[c].getAttribute('data-cat') !== cat);
       }
@@ -242,7 +242,16 @@
       var h = (location.hash || '').replace('#', '');
       if (!h) return;
       var tb = pf.querySelector('.pf-tab[data-cat="' + h + '"]');
-      if (tb) { tb.click(); return; }
+      if (tb) {
+        // Si ya estaba en esa categoría, el click se sale solo y el filtro
+        // de técnica se queda puesto: llegar a #pestanas desde #1x1 dejaba
+        // nueve fotos de veintiocho.  Hay que apagar el filtro a mano.
+        if (tb.classList.contains('activo')) {
+          var td = chipTodo(h);
+          if (td && !td.classList.contains('activo')) td.click();
+        } else { tb.click(); }
+        return;
+      }
       var ch = pf.querySelector('.pf-f[data-tec="' + h + '"]');
       if (ch) {
         // Cada técnica vive dentro de una categoría: hay que activar la suya
